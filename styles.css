@@ -32,6 +32,38 @@ a {
   text-decoration: none;
 }
 
+.site-header {
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.84);
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 8px 0;
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
 .page {
   width: min(1120px, calc(100% - 40px));
   margin: 0 auto;
@@ -119,28 +151,10 @@ h1 {
   background: #254f88;
 }
 
-.button-secondary {
-  border: 1px solid var(--line);
-  background: var(--surface);
-  color: var(--accent);
-}
-
-.button-secondary:hover {
-  background: var(--accent-soft);
-}
-
 .conference-hero h1 {
   font-size: clamp(38px, 6vw, 66px);
 }
 
-.conference-nav {
-  margin-bottom: 16px;
-  color: var(--accent);
-  font-size: 14px;
-  font-weight: 750;
-}
-
-.conference-nav a:hover,
 .conference-row-actions a:hover {
   text-decoration: underline;
 }
@@ -722,8 +736,12 @@ h1 {
 }
 
 @media (max-width: 820px) {
-  .page {
+  .page,
+  .site-nav {
     width: min(100% - 28px, 680px);
+  }
+
+  .page {
     padding: 32px 0;
   }
 
