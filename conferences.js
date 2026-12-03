@@ -40,6 +40,15 @@ function conferenceRow({ entry: [abbr, name, publisher, url], next, category, gr
   const title = element("h4", abbr || name);
   details.append(title);
   if (abbr) details.append(element("p", name));
+  if (next) {
+    const eventDetails = [
+      next.place && `Location: ${next.place}`,
+      next.eventDates && `Conference dates: ${next.eventDates}`,
+    ].filter(Boolean);
+    if (eventDetails.length) {
+      details.append(element("p", eventDetails.join(" · "), "conference-publisher"));
+    }
+  }
   details.append(element("span", publisher, "conference-publisher"));
   if (sorted) {
     details.append(element("p", `${category.field} · Rank ${grade}`, "conference-publisher"));
@@ -56,11 +65,6 @@ function conferenceRow({ entry: [abbr, name, publisher, url], next, category, gr
     const dates = element("div", "", "conference-dates");
     const caption = element("p", `${next.year}${next.comment ? ` · ${next.comment}` : ""}`, "conference-publisher");
     dates.append(caption);
-    const eventDetails = [
-      next.place && `Location: ${next.place}`,
-      next.eventDates && `Conference dates: ${next.eventDates}`,
-    ].filter(Boolean);
-    if (eventDetails.length) dates.append(element("p", eventDetails.join(" · ")));
     for (const [label, date] of [["Abstract registration", next.abstract], ["Paper submission", next.submission]]) {
       if (!date) continue;
       const line = element("p", `${label} `);
