@@ -61,6 +61,24 @@ function matchConference(entries, abbr, url) {
 const now = new Date();
 const cutoff = `${now.getUTCFullYear() - 1}-01-01`;
 const deadlines = {};
+const events = {};
+
+function publishedText(value) {
+  return typeof value === "string" && !/^(?:tbd|tba|unknown|n\/a)$/i.test(value.trim())
+    ? value.trim() || null
+    : null;
+}
+
+function eventEnd(date, year) {
+  const months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+  const range = [...(date || "").matchAll(/\b(Jan\w*|Feb\w*|Mar\w*|Apr\w*|May|Jun\w*|Jul\w*|Aug\w*|Sep\w*|Oct\w*|Nov\w*|Dec\w*)\.?\s+(\d{1,2})(?:\s*[-–—]\s*(\d{1,2}))?(?!\d)/gi)];
+  const last = range.at(-1);
+  if (!last) return null;
+  const month = months.findIndex(value => value.toLowerCase() === last[1].slice(0, 3).toLowerCase());
+  const end = Date.UTC(year, month, Number(last[3] || last[2]));
+  return new Date(end).getUTCMonth() === month ? end + 36 * 3_600_000 : null;
+}
+
 let matched = 0;
 for (const [index, category] of categories.entries()) {
   const code = fields[index];
@@ -73,8 +91,23 @@ for (const [index, category] of categories.entries()) {
     const entry = matchConference(entries, abbr, url);
     if (!entry) continue;
     matched++;
+    const venueKey = JSON.stringify([category.field, abbr || name]);
     const rounds = [];
+    const upcomingEvents = [];
     for (const { year, link, place, date, timezone, timeline } of entry.confs || []) {
+      const event = {
+        year,
+        place: publishedText(place),
+        eventDates: publishedText(date),
+        website: typeof link === "string" && /^https?:\/\//i.test(link) ? link : null,
+        source: entry.source,
+      };
+      if (Number.isInteger(year) && year >= now.getUTCFullYear() && (event.place || event.eventDates)) {
+        const end = eventEnd(event.eventDates, year);
+        if (end ? end >= now.getTime() : year > now.getUTCFullYear()) {
+          upcomingEvents.push({ ...event, endsAt: end ? new Date(end).toISOString() : null });
+        }
+      }
       if (!Array.isArray(timeline)) continue;
       for (const { deadline, abstract_deadline: abstract, comment } of timeline) {
         if (![deadline, abstract].some(value => typeof value === "string" && /^\d{4}-/.test(value) && value >= cutoff)) continue;
@@ -83,27 +116,23 @@ for (const [index, category] of categories.entries()) {
         if (!submissionUtc && !abstractUtc) continue;
         if (![submissionUtc, abstractUtc].some(value => value && Date.parse(value) >= now.getTime())) continue;
         rounds.push({
-          year,
-          place: typeof place === "string" && !/^(?:tbd|tba|unknown|n\/a)$/i.test(place.trim())
-            ? place.trim() || null
-            : null,
-          eventDates: typeof date === "string" && !/^(?:tbd|tba|unknown|n\/a)$/i.test(date.trim())
-            ? date.trim() || null
-            : null,
+          ...event,
           timezone,
           submission: submissionUtc ? { local: deadline, utc: submissionUtc } : null,
           abstract: abstractUtc ? { local: abstract, utc: abstractUtc } : null,
           comment: typeof comment === "string" ? comment : null,
-          website: typeof link === "string" && /^https?:\/\//i.test(link) ? link : null,
-          source: entry.source,
         });
       }
     }
-    if (rounds.length) deadlines[JSON.stringify([category.field, abbr || name])] = rounds;
+    if (rounds.length) deadlines[venueKey] = rounds;
+    if (upcomingEvents.length) {
+      events[venueKey] = upcomingEvents.sort((a, b) => a.year - b.year ||
+        (Date.parse(a.endsAt) || Infinity) - (Date.parse(b.endsAt) || Infinity));
+    }
   }
 }
 
 if (!matched || !Object.keys(deadlines).length) throw new Error("No deadline records matched the CCF directory.");
 const output = path.join(site, "conference-deadlines.json");
-fs.writeFileSync(output, JSON.stringify({ syncedAt: now.toISOString(), deadlines }, null, 2) + "\n");
+fs.writeFileSync(output, JSON.stringify({ syncedAt: now.toISOString(), deadlines, events }, null, 2) + "\n");
 console.log(`Matched ${matched} conferences and wrote upcoming dates for ${Object.keys(deadlines).length}.`);

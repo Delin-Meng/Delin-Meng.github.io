@@ -9,6 +9,7 @@ const count = document.querySelector("#conference-count");
 const syncStatus = document.querySelector("#conference-sync-status");
 const grades = ["A", "B", "C"];
 let deadlines = null;
+let events = {};
 
 function element(tag, content, className) {
   const node = document.createElement(tag);
@@ -25,8 +26,8 @@ function externalLink(label, url) {
   return link;
 }
 
-function nextDeadline(category, [abbr, name], now) {
-  const rounds = deadlines?.[JSON.stringify([category.field, abbr || name])] || [];
+function nextDeadline(venueKey, now) {
+  const rounds = deadlines?.[venueKey] || [];
   return rounds.reduce((next, round) => {
     const instant = Math.min(...[round.abstract, round.submission]
       .map(date => Date.parse(date?.utc))
@@ -35,7 +36,7 @@ function nextDeadline(category, [abbr, name], now) {
   }, null);
 }
 
-function conferenceRow({ entry: [abbr, name, publisher, url, bk21], next, category, grade }, sorted = false) {
+function conferenceRow({ entry: [abbr, name, publisher, url, bk21], next, event, category, grade }, sorted = false) {
   const row = element("li", "", "conference-row");
   const details = element("div", "", "conference-details");
   const title = element("h4", abbr || name);
@@ -46,10 +47,10 @@ function conferenceRow({ entry: [abbr, name, publisher, url, bk21], next, catego
   }
   details.append(heading);
   if (abbr) details.append(element("p", name));
-  if (next) {
+  if (event) {
     const eventDetails = [
-      next.place && `Location: ${next.place}`,
-      next.eventDates && `Conference dates: ${next.eventDates}`,
+      event.place && `Location: ${event.place}`,
+      event.eventDates && `Conference dates: ${event.eventDates}`,
     ].filter(Boolean);
     if (eventDetails.length) {
       details.append(element("p", eventDetails.join(" · "), "conference-event-details"));
@@ -85,7 +86,15 @@ function conferenceRow({ entry: [abbr, name, publisher, url, bk21], next, catego
     dates.append(links);
     row.append(dates);
   } else if (deadlines) {
-    row.append(element("p", "No upcoming deadline available", "conference-dates conference-publisher"));
+    const dates = element("div", "", "conference-dates");
+    dates.append(element("p", "No upcoming deadline available", "conference-publisher"));
+    if (event) {
+      const links = element("div", "", "conference-row-actions");
+      if (event.website) links.append(externalLink("Conference website", event.website));
+      links.append(externalLink("CCFDDL record", event.source));
+      dates.append(links);
+    }
+    row.append(dates);
   }
   if (actions.children.length) row.append(actions);
   return row;
@@ -110,9 +119,13 @@ function renderConferences() {
         }
         const searchable = [...entry.slice(0, 3), category.field, category.chinese].join(" ").toLowerCase();
         if (!words.every(word => searchable.includes(word))) return;
-        const next = nextDeadline(category, entry, now);
+        const venueKey = JSON.stringify([category.field, entry[0] || entry[1]]);
+        const next = nextDeadline(venueKey, now);
         if (upcoming.checked && !next) return;
-        matches.push({ category, grade, entry, next });
+        const event = next ?? events[venueKey]?.find(edition => edition.endsAt
+          ? Date.parse(edition.endsAt) >= now
+          : edition.year > new Date(now).getUTCFullYear());
+        matches.push({ category, grade, entry, next, event });
       });
     }
   });
@@ -179,6 +192,7 @@ async function loadDeadlines() {
     const syncedAt = new Date(snapshot.syncedAt);
     if (!Number.isFinite(syncedAt.getTime()) || !snapshot.deadlines) throw new Error("Invalid snapshot");
     deadlines = snapshot.deadlines;
+    events = snapshot.events || {};
     upcoming.disabled = false;
     sort.disabled = false;
     const updated = new Intl.DateTimeFormat("en", {
