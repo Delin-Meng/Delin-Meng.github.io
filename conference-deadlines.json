@@ -1,9 +1,10 @@
 {
-  "syncedAt": "2026-12-03T07:29:06.488Z",
+  "syncedAt": "2026-12-03T07:36:35.091Z",
   "deadlines": {
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ISCA\"]": [
       {
         "year": 2027,
+        "place": "Atlanta, Georgia, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-13 23:59:59",
@@ -21,6 +22,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ACM SIGOPS ATC（原 USENIX ATC）\"]": [
       {
         "year": 2027,
+        "place": "Rennes, France",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-19 23:59:59",
@@ -35,6 +37,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"HPDC\"]": [
       {
         "year": 2027,
+        "place": "Atlanta, GA, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-18 23:59:59",
@@ -52,6 +55,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"SPAA\"]": [
       {
         "year": 2027,
+        "place": "Atlanta, GA, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-29 23:59:59",
@@ -69,6 +73,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ICDCS\"]": [
       {
         "year": 2027,
+        "place": "Melbourne, Australia",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-13 23:59:59",
@@ -86,6 +91,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"SIG-METRICS\"]": [
       {
         "year": 2027,
+        "place": "Atlanta, Georgia, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-11 23:59:59",
@@ -103,6 +109,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ICS\"]": [
       {
         "year": 2027,
+        "place": "Atlanta, Georgia, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-07 23:59:59",
@@ -120,6 +127,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"CF\"]": [
       {
         "year": 2027,
+        "place": "Trento, Italy",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-25 23:59:59",
@@ -137,6 +145,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ETS\"]": [
       {
         "year": 2027,
+        "place": "London, UK",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-15 23:59:59",
@@ -154,6 +163,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"FCCM\"]": [
       {
         "year": 2027,
+        "place": "Provo, Utah, USA",
         "timezone": "UTC-12",
         "submission": {
           "local": "2027-01-17 23:59:59",
@@ -171,6 +181,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"CCGRID\"]": [
       {
         "year": 2027,
+        "place": "Dallas-Fort Worth, Texas, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-08 23:59:59",
@@ -188,6 +199,7 @@
     "[\"Computer Networks\",\"SIGCOMM\"]": [
       {
         "year": 2027,
+        "place": "Bangkok, Thailand",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-02 23:59:59",
@@ -202,6 +214,7 @@
     "[\"Computer Networks\",\"CoNEXT\"]": [
       {
         "year": 2027,
+        "place": "Rio de Janeiro, Brazil",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-04 23:59:00",
@@ -217,6 +230,7 @@
       },
       {
         "year": 2027,
+        "place": "Rio de Janeiro, Brazil",
         "timezone": "AoE",
         "submission": {
           "local": "2027-06-04 23:59:59",
@@ -234,6 +248,7 @@
     "[\"Computer Networks\",\"SECON\"]": [
       {
         "year": 2027,
+        "place": "Lisbon, Portugal",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-22 23:59:59",
@@ -248,6 +263,7 @@
     "[\"Computer Networks\",\"MobiSys\"]": [
       {
         "year": 2027,
+        "place": "Ho Chi Minh City, Vietnam",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-04 23:59:59",
@@ -265,6 +281,7 @@
     "[\"Computer Networks\",\"NOSSDAV\"]": [
       {
         "year": 2027,
+        "place": "Ghent, Belgium",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-11 23:59:59",
@@ -279,6 +296,7 @@
     "[\"Computer Networks\",\"IMC\"]": [
       {
         "year": 2027,
+        "place": "Atlanta, GA, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2027-04-07 23:59:59",
@@ -296,6 +314,7 @@
     "[\"Computer Networks\",\"ICCCN\"]": [
       {
         "year": 2027,
+        "place": "Rome, Italy",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-19 23:59:59",
@@ -313,6 +332,7 @@
     "[\"Computer Networks\",\"Networking\"]": [
       {
         "year": 2027,
+        "place": "Dublin, Ireland",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-22 23:59:59",
@@ -330,6 +350,7 @@
     "[\"Network & Information Security\",\"USENIX Security\"]": [
       {
         "year": 2027,
+        "place": "Denver, CO, USA",
         "timezone": "UTC-12",
         "submission": {
           "local": "2027-01-26 23:59:59",
@@ -347,6 +368,7 @@
     "[\"Network & Information Security\",\"CSFW\"]": [
       {
         "year": 2027,
+        "place": "Tokyo, Japan",
         "timezone": "UTC-12",
         "submission": {
           "local": "2027-01-28 23:59:59",
@@ -361,6 +383,7 @@
     "[\"Network & Information Security\",\"CHES\"]": [
       {
         "year": 2027,
+        "place": "Cancún, Mexico",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-15 23:59:59",
@@ -373,6 +396,7 @@
       },
       {
         "year": 2027,
+        "place": "Cancún, Mexico",
         "timezone": "AoE",
         "submission": {
           "local": "2027-04-15 23:59:59",
@@ -387,6 +411,7 @@
     "[\"Network & Information Security\",\"DSN\"]": [
       {
         "year": 2027,
+        "place": "Berlin, Germany",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-02 23:59:59",
@@ -404,6 +429,7 @@
     "[\"Network & Information Security\",\"SACMAT\"]": [
       {
         "year": 2027,
+        "place": "Durham, England, United Kingdom",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-12 23:59:59",
@@ -418,6 +444,7 @@
     "[\"Network & Information Security\",\"ACNS\"]": [
       {
         "year": 2027,
+        "place": "Royal Holloway, Egham, UK",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-21 23:59:59",
@@ -432,6 +459,7 @@
     "[\"Network & Information Security\",\"AsiaCCS\"]": [
       {
         "year": 2027,
+        "place": "Macau, China",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-11 23:59:59",
@@ -446,6 +474,7 @@
     "[\"Network & Information Security\",\"ACISP\"]": [
       {
         "year": 2027,
+        "place": "Melbourne, Australia",
         "timezone": "AoE",
         "submission": {
           "local": "2027-03-01 23:59:59",
@@ -460,6 +489,7 @@
     "[\"Network & Information Security\",\"SEC\"]": [
       {
         "year": 2027,
+        "place": "Linköping University, Linköping, Sweden",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-15 23:59:59",
@@ -474,6 +504,7 @@
     "[\"Network & Information Security\",\"ICDF2C\"]": [
       {
         "year": 2027,
+        "place": "New York, USA",
         "timezone": "UTC-12",
         "submission": {
           "local": "2026-12-15 23:59:59",
@@ -488,6 +519,7 @@
     "[\"Network & Information Security\",\"SecureComm\"]": [
       {
         "year": 2027,
+        "place": "Hefei, China",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-01 23:59:59",
@@ -500,6 +532,7 @@
       },
       {
         "year": 2027,
+        "place": "Hefei, China",
         "timezone": "AoE",
         "submission": {
           "local": "2027-04-15 23:59:59",
@@ -514,6 +547,7 @@
     "[\"Network & Information Security\",\"PETS\"]": [
       {
         "year": 2027,
+        "place": "Delft, The Netherlands",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-28 23:59:59",
@@ -528,6 +562,7 @@
     "[\"Network & Information Security\",\"EuroS&P\"]": [
       {
         "year": 2027,
+        "place": "Madrid, Spain",
         "timezone": "UTC-12",
         "submission": {
           "local": "2026-12-02 23:59:59",
@@ -545,6 +580,7 @@
     "[\"Network & Information Security\",\"CODASPY\"]": [
       {
         "year": 2027,
+        "place": "Fort Collins, Colorado, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-07 23:59:59",
@@ -562,6 +598,7 @@
     "[\"Network & Information Security\",\"BlockSys\"]": [
       {
         "year": 2027,
+        "place": "Foshan, China",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-31 23:59:59",
@@ -576,6 +613,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"OOPSLA\"]": [
       {
         "year": 2027,
+        "place": "Prague, Czechia",
         "timezone": "AoE",
         "submission": {
           "local": "2027-04-07 23:59:59",
@@ -590,6 +628,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"ISSTA\"]": [
       {
         "year": 2027,
+        "place": "Singapore",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-11 23:59:59",
@@ -607,6 +646,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"OSDI\"]": [
       {
         "year": 2027,
+        "place": "Baltimore, MD, USA",
         "timezone": "UTC",
         "submission": {
           "local": "2026-12-08 22:59:59",
@@ -624,6 +664,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"ECOOP\"]": [
       {
         "year": 2027,
+        "place": "Turin, Italy",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-11 23:59:59",
@@ -638,6 +679,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"RE\"]": [
       {
         "year": 2027,
+        "place": "Milan, Italy",
         "timezone": "AoE",
         "submission": {
           "local": "2027-03-01 23:59:59",
@@ -655,6 +697,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"ICFP\"]": [
       {
         "year": 2027,
+        "place": "Nijmegen, Netherlands",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-25 23:59:59",
@@ -669,6 +712,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"MoDELS\"]": [
       {
         "year": 2027,
+        "place": "Budapest, Hungary",
         "timezone": "AoE",
         "submission": {
           "local": "2027-03-19 23:59:59",
@@ -686,6 +730,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"ICSME\"]": [
       {
         "year": 2027,
+        "place": "Toronto, Canada",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-26 23:59:59",
@@ -703,6 +748,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"Middleware\"]": [
       {
         "year": 2027,
+        "place": "Kyoto, Japan",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-04 23:59:00",
@@ -718,6 +764,7 @@
       },
       {
         "year": 2027,
+        "place": "Kyoto, Japan",
         "timezone": "AoE",
         "submission": {
           "local": "2027-06-04 23:59:59",
@@ -735,6 +782,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"HotOS\"]": [
       {
         "year": 2027,
+        "place": "Burghausen, Bavaria, Germany",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-01 23:59:59",
@@ -749,6 +797,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"CC\"]": [
       {
         "year": 2027,
+        "place": "Salt Lake City, Utah, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-03 23:59:59",
@@ -763,6 +812,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"EASE\"]": [
       {
         "year": 2027,
+        "place": "Hanoi, Vietnam",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-22 23:59:59",
@@ -780,6 +830,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"ISPASS\"]": [
       {
         "year": 2027,
+        "place": "New York City, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-18 23:59:59",
@@ -797,6 +848,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"COMPSAC\"]": [
       {
         "year": 2027,
+        "place": "Tokyo, Japan",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-31 23:59:59",
@@ -811,6 +863,7 @@
     "[\"Databases, Data Mining & Information Retrieval\",\"SIGIR\"]": [
       {
         "year": 2027,
+        "place": "San Jose, California, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-21 23:59:59",
@@ -828,6 +881,7 @@
     "[\"Databases, Data Mining & Information Retrieval\",\"VLDB\"]": [
       {
         "year": 2027,
+        "place": "Athens, Greece",
         "timezone": "PT",
         "submission": {
           "local": "2027-01-01 17:00:00",
@@ -843,6 +897,7 @@
       },
       {
         "year": 2027,
+        "place": "Athens, Greece",
         "timezone": "PT",
         "submission": {
           "local": "2027-02-01 17:00:00",
@@ -858,6 +913,7 @@
       },
       {
         "year": 2027,
+        "place": "Athens, Greece",
         "timezone": "PT",
         "submission": {
           "local": "2027-03-01 17:00:00",
@@ -875,6 +931,7 @@
     "[\"Databases, Data Mining & Information Retrieval\",\"PODS\"]": [
       {
         "year": 2027,
+        "place": "Huntington Beach, California, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-10 23:59:59",
@@ -892,6 +949,7 @@
     "[\"Databases, Data Mining & Information Retrieval\",\"ICDM\"]": [
       {
         "year": 2027,
+        "place": "Brisbane, Australia",
         "timezone": "AoE",
         "submission": {
           "local": "2027-06-06 23:59:59",
@@ -906,6 +964,7 @@
     "[\"Databases, Data Mining & Information Retrieval\",\"APWeb\"]": [
       {
         "year": 2027,
+        "place": "Guiyang, China / Online",
         "timezone": "AoE",
         "submission": {
           "local": "2027-03-09 23:59:59",
@@ -918,6 +977,7 @@
       },
       {
         "year": 2027,
+        "place": "Guiyang, China / Online",
         "timezone": "AoE",
         "submission": {
           "local": "2027-05-14 23:59:59",
@@ -932,6 +992,7 @@
     "[\"Databases, Data Mining & Information Retrieval\",\"ESWC\"]": [
       {
         "year": 2027,
+        "place": "Limassol, Cyprus",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-17 23:59:59",
@@ -949,6 +1010,7 @@
     "[\"Databases, Data Mining & Information Retrieval\",\"MDM\"]": [
       {
         "year": 2027,
+        "place": "Hamilton, New Zealand",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-25 23:59:59",
@@ -963,6 +1025,7 @@
     "[\"Databases, Data Mining & Information Retrieval\",\"PAKDD\"]": [
       {
         "year": 2027,
+        "place": "Wellington, New Zealand",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-04 23:59:59",
@@ -977,6 +1040,7 @@
     "[\"Computer Science Theory\",\"CAV\"]": [
       {
         "year": 2027,
+        "place": "KIT, Amsterdam, The Netherlands",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-20 23:59:59",
@@ -991,6 +1055,7 @@
     "[\"Computer Science Theory\",\"LICS\"]": [
       {
         "year": 2027,
+        "place": "Montréal, Canada",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-21 23:59:59",
@@ -1008,6 +1073,7 @@
     "[\"Computer Science Theory\",\"SoCG\"]": [
       {
         "year": 2027,
+        "place": "Bengaluru, India",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-02 23:59:59",
@@ -1022,6 +1088,7 @@
     "[\"Computer Science Theory\",\"CCC\"]": [
       {
         "year": 2027,
+        "place": "Seattle, Washington, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-05 23:59:59",
@@ -1036,6 +1103,7 @@
     "[\"Computer Science Theory\",\"CADE\"]": [
       {
         "year": 2027,
+        "place": "Nijmegen, Netherlands",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-22 23:59:59",
@@ -1053,6 +1121,7 @@
     "[\"Computer Science Theory\",\"SAT\"]": [
       {
         "year": 2027,
+        "place": "Barcelona, Spain",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-22 23:59:59",
@@ -1070,6 +1139,7 @@
     "[\"Computer Science Theory\",\"FSCD（原RTA）\"]": [
       {
         "year": 2027,
+        "place": "Nijmegen, Netherlands",
         "timezone": "AoE",
         "submission": {
           "local": "2027-04-26 23:59:59",
@@ -1087,6 +1157,7 @@
     "[\"Computer Graphics & Multimedia\",\"SIGGRAPH\"]": [
       {
         "year": 2027,
+        "place": "Anaheim, California",
         "timezone": "UTC+0",
         "submission": {
           "local": "2027-01-28 22:00:00",
@@ -1104,6 +1175,7 @@
     "[\"Computer Graphics & Multimedia\",\"ICMR\"]": [
       {
         "year": 2027,
+        "place": "Singapore",
         "timezone": "UTC-12",
         "submission": {
           "local": "2027-01-31 23:59:59",
@@ -1118,6 +1190,7 @@
     "[\"Computer Graphics & Multimedia\",\"EuroVis\"]": [
       {
         "year": 2027,
+        "place": "Stuttgart, Germany",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-02 23:59:59",
@@ -1135,6 +1208,7 @@
     "[\"Computer Graphics & Multimedia\",\"ICME\"]": [
       {
         "year": 2027,
+        "place": "Xiamen, China",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-30 23:59:59",
@@ -1149,6 +1223,7 @@
     "[\"Computer Graphics & Multimedia\",\"SPM\"]": [
       {
         "year": 2027,
+        "place": "Singapore",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-07 23:59:59",
@@ -1166,6 +1241,7 @@
     "[\"Computer Graphics & Multimedia\",\"INTER-SPEECH\"]": [
       {
         "year": 2027,
+        "place": "São Paulo, Brazil",
         "timezone": "UTC+0",
         "submission": {
           "local": "2027-02-10 11:59:59",
@@ -1180,6 +1256,7 @@
     "[\"Computer Graphics & Multimedia\",\"CASAXR（原CASA）\"]": [
       {
         "year": 2027,
+        "place": "Xi'an, China",
         "timezone": "UTC+0",
         "submission": {
           "local": "2027-02-04 23:59:59",
@@ -1194,6 +1271,7 @@
     "[\"Computer Graphics & Multimedia\",\"CGI\"]": [
       {
         "year": 2027,
+        "place": "Cairns, Australia",
         "timezone": "UTC",
         "submission": {
           "local": "2027-04-21 11:59:59",
@@ -1208,6 +1286,7 @@
     "[\"Computer Graphics & Multimedia\",\"GMP\"]": [
       {
         "year": 2027,
+        "place": "Singapore",
         "timezone": "UTC",
         "submission": {
           "local": "2026-12-21 23:59:59",
@@ -1225,6 +1304,7 @@
     "[\"Computer Graphics & Multimedia\",\"ICIP\"]": [
       {
         "year": 2027,
+        "place": "Singapore",
         "timezone": "AoE",
         "submission": {
           "local": "2027-03-31 23:59:59",
@@ -1239,6 +1319,7 @@
     "[\"Computer Graphics & Multimedia\",\"SMI\"]": [
       {
         "year": 2027,
+        "place": "Singapore",
         "timezone": "AoE",
         "submission": {
           "local": "2027-03-08 23:59:59",
@@ -1256,6 +1337,7 @@
     "[\"Artificial Intelligence\",\"ACL\"]": [
       {
         "year": 2027,
+        "place": "Kyoto, Japan",
         "timezone": "UTC-12",
         "submission": {
           "local": "2027-01-04 23:59:59",
@@ -1270,6 +1352,7 @@
     "[\"Artificial Intelligence\",\"ICML\"]": [
       {
         "year": 2027,
+        "place": "Riocentro, Rio de Janeiro, Brazil",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-22 23:59:59",
@@ -1287,6 +1370,7 @@
     "[\"Artificial Intelligence\",\"COLT\"]": [
       {
         "year": 2027,
+        "place": "Tokyo, Japan",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-29 23:59:59",
@@ -1301,6 +1385,7 @@
     "[\"Artificial Intelligence\",\"ECAI\"]": [
       {
         "year": 2027,
+        "place": "Athens, Greece",
         "timezone": "AoE",
         "submission": {
           "local": "2027-04-14 23:59:59",
@@ -1315,6 +1400,7 @@
     "[\"Artificial Intelligence\",\"ICAPS\"]": [
       {
         "year": 2027,
+        "place": "Columbia, SC, USA",
         "timezone": "UTC-12",
         "submission": {
           "local": "2026-12-14 23:59:59",
@@ -1332,6 +1418,7 @@
     "[\"Artificial Intelligence\",\"COLING\"]": [
       {
         "year": 2027,
+        "place": "Macau SAR, China / Online",
         "timezone": "UTC-12",
         "submission": {
           "local": "2026-12-23 23:59:59",
@@ -1346,6 +1433,7 @@
     "[\"Artificial Intelligence\",\"KR\"]": [
       {
         "year": 2027,
+        "place": "Buenos Aires, Argentina",
         "timezone": "AoE",
         "submission": {
           "local": "2027-04-28 23:59:59",
@@ -1363,6 +1451,7 @@
     "[\"Artificial Intelligence\",\"AAMAS\"]": [
       {
         "year": 2027,
+        "place": "Hanoi, Vietnam",
         "timezone": "AoE",
         "submission": {
           "local": "2026-12-11 23:59:59",
@@ -1377,6 +1466,7 @@
     "[\"Artificial Intelligence\",\"NAACL\"]": [
       {
         "year": 2027,
+        "place": "San Francisco, California, USA",
         "timezone": "UTC-12",
         "submission": {
           "local": "2026-12-23 23:59:59",
@@ -1391,6 +1481,7 @@
     "[\"Artificial Intelligence\",\"IJCAI\"]": [
       {
         "year": 2027,
+        "place": "Kyoto, Japan",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-11 23:59:59",
@@ -1408,6 +1499,7 @@
     "[\"Artificial Intelligence\",\"GECCO\"]": [
       {
         "year": 2027,
+        "place": "Kraków, Poland",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-25 23:59:59",
@@ -1425,6 +1517,7 @@
     "[\"Artificial Intelligence\",\"IROS\"]": [
       {
         "year": 2027,
+        "place": "Florence, Italy",
         "timezone": "AoE",
         "submission": {
           "local": "2027-03-01 23:59:59",
@@ -1439,6 +1532,7 @@
     "[\"Artificial Intelligence\",\"ICDAR\"]": [
       {
         "year": 2027,
+        "place": "Kuala Lumpur, Malaysia",
         "timezone": "AoE",
         "submission": {
           "local": "2027-03-05 23:59:59",
@@ -1456,6 +1550,7 @@
     "[\"Artificial Intelligence\",\"ICPR\"]": [
       {
         "year": 2027,
+        "place": "Online",
         "timezone": "AoE",
         "submission": {
           "local": "2027-03-08 23:59:59",
@@ -1473,6 +1568,7 @@
     "[\"Artificial Intelligence\",\"IJCB\"]": [
       {
         "year": 2027,
+        "place": "Foz do Iguaçu, Brazil",
         "timezone": "AoE",
         "submission": {
           "local": "2027-04-10 23:59:59",
@@ -1487,6 +1583,7 @@
     "[\"Artificial Intelligence\",\"IJCNN\"]": [
       {
         "year": 2027,
+        "place": "Cape Town, South Africa",
         "timezone": "UTC-12",
         "submission": {
           "local": "2027-01-31 23:59:59",
@@ -1501,6 +1598,7 @@
     "[\"Artificial Intelligence\",\"IEEE CEC\"]": [
       {
         "year": 2027,
+        "place": "Edinburgh, Scotland, UK",
         "timezone": "UTC-12",
         "submission": {
           "local": "2027-02-28 23:59:59",
@@ -1515,6 +1613,7 @@
     "[\"Human–Computer Interaction & Ubiquitous Computing\",\"UIST\"]": [
       {
         "year": 2027,
+        "place": "VIECON - Vienna Congress & Convention Center, Vienna, Austria",
         "timezone": "AoE",
         "submission": {
           "local": "2027-04-07 23:59:59",
@@ -1532,6 +1631,7 @@
     "[\"Human–Computer Interaction & Ubiquitous Computing\",\"MobileHCI\"]": [
       {
         "year": 2027,
+        "place": "Limassol, Cyprus",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-17 23:59:59",
@@ -1549,6 +1649,7 @@
     "[\"Human–Computer Interaction & Ubiquitous Computing\",\"ICWSM\"]": [
       {
         "year": 2027,
+        "place": "Edinburgh, Scotland",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-15 23:59:59",
@@ -1563,6 +1664,7 @@
     "[\"Human–Computer Interaction & Ubiquitous Computing\",\"DIS\"]": [
       {
         "year": 2027,
+        "place": "Stockholm, Sweden",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-18 23:59:59",
@@ -1580,6 +1682,7 @@
     "[\"Human–Computer Interaction & Ubiquitous Computing\",\"GI\"]": [
       {
         "year": 2027,
+        "place": "Winnipeg, Canada",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-05 23:59:59",
@@ -1594,6 +1697,7 @@
     "[\"Human–Computer Interaction & Ubiquitous Computing\",\"IEEE World Haptics Conference\"]": [
       {
         "year": 2027,
+        "place": "Boston, Massachusetts, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-05 23:59:59",
@@ -1611,6 +1715,7 @@
     "[\"Human–Computer Interaction & Ubiquitous Computing\",\"INTERACT\"]": [
       {
         "year": 2027,
+        "place": "Tallinn, Estonia",
         "timezone": "AoE",
         "submission": {
           "local": "2027-02-01 23:59:59",
@@ -1628,6 +1733,7 @@
     "[\"Human–Computer Interaction & Ubiquitous Computing\",\"IDC\"]": [
       {
         "year": 2027,
+        "place": "Seattle, Washington, USA",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-25 23:59:59",
@@ -1645,6 +1751,7 @@
     "[\"Interdisciplinary & Emerging Areas\",\"ISMB\"]": [
       {
         "year": 2027,
+        "place": "Copenhagen, Denmark",
         "timezone": "AoE",
         "submission": {
           "local": "2027-01-14 23:59:00",
@@ -1659,6 +1766,7 @@
     "[\"Interdisciplinary & Emerging Areas\",\"MICCAI\"]": [
       {
         "year": 2027,
+        "place": "Auckland, New Zealand",
         "timezone": "PT",
         "submission": {
           "local": "2027-02-25 23:59:59",
@@ -1676,6 +1784,7 @@
     "[\"Interdisciplinary & Emerging Areas\",\"ICIC\"]": [
       {
         "year": 2027,
+        "place": "Jinan, China",
         "timezone": "AoE",
         "submission": {
           "local": "2027-03-15 23:59:59",

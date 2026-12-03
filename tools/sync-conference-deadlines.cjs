@@ -74,7 +74,7 @@ for (const [index, category] of categories.entries()) {
     if (!entry) continue;
     matched++;
     const rounds = [];
-    for (const { year, link, timezone, timeline } of entry.confs || []) {
+    for (const { year, link, place, timezone, timeline } of entry.confs || []) {
       if (!Array.isArray(timeline)) continue;
       for (const { deadline, abstract_deadline: abstract, comment } of timeline) {
         if (![deadline, abstract].some(value => typeof value === "string" && /^\d{4}-/.test(value) && value >= cutoff)) continue;
@@ -84,6 +84,9 @@ for (const [index, category] of categories.entries()) {
         if (![submissionUtc, abstractUtc].some(value => value && Date.parse(value) >= now.getTime())) continue;
         rounds.push({
           year,
+          place: typeof place === "string" && !/^(?:tbd|tba|unknown|n\/a)$/i.test(place.trim())
+            ? place.trim() || null
+            : null,
           timezone,
           submission: submissionUtc ? { local: deadline, utc: submissionUtc } : null,
           abstract: abstractUtc ? { local: abstract, utc: abstractUtc } : null,
