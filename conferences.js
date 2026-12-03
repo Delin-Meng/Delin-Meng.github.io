@@ -56,7 +56,11 @@ function conferenceRow({ entry: [abbr, name, publisher, url], next, category, gr
     const dates = element("div", "", "conference-dates");
     const caption = element("p", `${next.year}${next.comment ? ` · ${next.comment}` : ""}`, "conference-publisher");
     dates.append(caption);
-    if (next.place) dates.append(element("p", `Location: ${next.place}`));
+    const eventDetails = [
+      next.place && `Location: ${next.place}`,
+      next.eventDates && `Conference dates: ${next.eventDates}`,
+    ].filter(Boolean);
+    if (eventDetails.length) dates.append(element("p", eventDetails.join(" · ")));
     for (const [label, date] of [["Abstract registration", next.abstract], ["Paper submission", next.submission]]) {
       if (!date) continue;
       const line = element("p", `${label} `);
