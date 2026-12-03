@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conferences Tracker | Delin Meng</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="scripts.js" defer></script>
+  <script src="conferences-data.js" defer></script>
+  <script src="conferences.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="hero conference-hero">
+      <div class="hero-content">
+        <nav class="conference-nav" aria-label="Site navigation">
+          <a href="index.html">Delin Meng</a>
+        </nav>
+        <h1>Conferences Tracker</h1>
+        <p class="subtitle">Browse venues from the China Computer Federation’s seventh edition (2026) conference directory.</p>
+      </div>
+      <aside class="profile-card conference-summary" aria-label="Directory totals">
+        <p><strong id="conference-total"></strong> conferences across <strong id="field-total"></strong> fields</p>
+        <dl id="rank-totals"></dl>
+      </aside>
+    </header>
+
+    <section class="panel conference-filters" aria-labelledby="filters-title">
+      <div class="section-heading">
+        <h2 id="filters-title">Find a conference</h2>
+        <span class="section-note">CCF 2026</span>
+      </div>
+      <div class="conference-controls">
+        <label>Search
+          <input type="search" id="conference-search" placeholder="e.g. SIGIR or recommender systems">
+        </label>
+        <label>Field
+          <select id="conference-field"><option value="">All fields</option></select>
+        </label>
+        <label>CCF rank
+          <select id="conference-rank">
+            <option value="">All ranks</option>
+            <option value="A">A</option>
+            <option value="B">B</option>
+            <option value="C">C</option>
+          </select>
+        </label>
+      </div>
+      <div class="conference-filter-footer">
+        <p id="conference-count" role="status"></p>
+      </div>
+      <noscript>Enable JavaScript to browse the conference directory.</noscript>
+    </section>
+
+    <div id="conference-results"></div>
+
+    <footer class="site-footer">
+      <span><strong>Delin Meng</strong> - Ph.D. Candidate</span>
+      <span>&copy; <span id="year"></span> Delin Meng. All rights reserved.</span>
+    </footer>
+  </main>
+</body>
+</html>
