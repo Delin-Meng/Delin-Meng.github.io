@@ -46,7 +46,7 @@ function conferenceRow({ entry: [abbr, name, publisher, url], next, category, gr
       next.eventDates && `Conference dates: ${next.eventDates}`,
     ].filter(Boolean);
     if (eventDetails.length) {
-      details.append(element("p", eventDetails.join(" · "), "conference-publisher"));
+      details.append(element("p", eventDetails.join(" · "), "conference-event-details"));
     }
   }
   details.append(element("span", publisher, "conference-publisher"));

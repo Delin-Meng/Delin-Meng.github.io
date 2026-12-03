@@ -343,6 +343,12 @@ h1 {
   font-size: 14px;
 }
 
+.conference-event-details {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 650;
+}
+
 .conference-row-actions {
   display: flex;
   flex-wrap: wrap;
