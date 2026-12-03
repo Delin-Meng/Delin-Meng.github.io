@@ -1,8 +1,14 @@
 const search = document.querySelector("#conference-search");
 const field = document.querySelector("#conference-field");
 const rank = document.querySelector("#conference-rank");
+const upcoming = document.querySelector("#conference-upcoming");
+const sort = document.querySelector("#conference-sort");
 const results = document.querySelector("#conference-results");
 const count = document.querySelector("#conference-count");
+const syncStatus = document.querySelector("#conference-sync-status");
+const grades = ["A", "B", "C"];
+let deadlines = null;
+
 function element(tag, content, className) {
   const node = document.createElement(tag);
   node.textContent = content;
@@ -10,64 +16,118 @@ function element(tag, content, className) {
   return node;
 }
 
-function conferenceRow([abbr, name, publisher, url]) {
+function externalLink(label, url) {
+  const link = element("a", label);
+  link.href = url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  return link;
+}
+
+function nextDeadline(category, [abbr, name], now) {
+  const rounds = deadlines?.[JSON.stringify([category.field, abbr || name])] || [];
+  return rounds.reduce((next, round) => {
+    const instant = Math.min(...[round.abstract, round.submission]
+      .map(date => Date.parse(date?.utc))
+      .filter(date => date >= now));
+    return instant < (next?.instant ?? Infinity) ? { ...round, instant } : next;
+  }, null);
+}
+
+function conferenceRow({ entry: [abbr, name, publisher, url], next, category, grade }, sorted = false) {
   const row = element("li", "", "conference-row");
   const details = element("div", "", "conference-details");
   const title = element("h4", abbr || name);
   details.append(title);
   if (abbr) details.append(element("p", name));
   details.append(element("span", publisher, "conference-publisher"));
+  if (sorted) {
+    details.append(element("p", `${category.field} · Rank ${grade}`, "conference-publisher"));
+  }
 
   const actions = element("div", "", "conference-row-actions");
   if (url) {
-    const link = element("a", "Directory link");
-    link.href = url;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
+    const link = externalLink("Directory link", url);
     link.setAttribute("aria-label", `Directory link for ${abbr || name}`);
     actions.append(link);
   }
   row.append(details);
-  if (url) row.append(actions);
+  if (next) {
+    const dates = element("div", "", "conference-dates");
+    const caption = element("p", `${next.year}${next.comment ? ` · ${next.comment}` : ""}`, "conference-publisher");
+    dates.append(caption);
+    for (const [label, date] of [["Abstract registration", next.abstract], ["Paper submission", next.submission]]) {
+      if (!date) continue;
+      const line = element("p", `${label} `);
+      const time = element("time", `${date.local.slice(0, 16)} ${next.timezone}`);
+      time.dateTime = date.utc;
+      line.append(time);
+      dates.append(line);
+    }
+    const links = element("div", "", "conference-row-actions");
+    if (next.website) links.append(externalLink("Conference website", next.website));
+    links.append(externalLink("CCFDDL record", next.source));
+    dates.append(links);
+    row.append(dates);
+  } else if (deadlines) {
+    row.append(element("p", "No upcoming deadline available", "conference-dates conference-publisher"));
+  }
+  if (actions.children.length) row.append(actions);
   return row;
 }
 
 function renderConferences() {
   const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const fragment = document.createDocumentFragment();
-  let matches = 0;
+  const now = Date.now();
+  const matches = [];
 
   conferenceCategories.forEach((category, index) => {
     if (field.value && field.value !== String(index)) return;
-    const panel = element("section", "", "panel conference-category");
-    const heading = element("h2", category.field);
-    heading.id = `conference-field-${index}`;
-    panel.setAttribute("aria-labelledby", heading.id);
-    const label = element("p", category.chinese, "conference-chinese");
-    label.lang = "zh";
-    panel.append(heading, label);
-
-    for (const grade of ["A", "B", "C"]) {
+    for (const grade of grades) {
       if (rank.value && rank.value !== grade) continue;
-      const list = element("ul", "", "conference-list");
       category[grade].forEach(entry => {
         const searchable = [...entry.slice(0, 3), category.field, category.chinese].join(" ").toLowerCase();
         if (!words.every(word => searchable.includes(word))) return;
-        list.append(conferenceRow(entry));
-        matches++;
+        const next = nextDeadline(category, entry, now);
+        if (upcoming.checked && !next) return;
+        matches.push({ category, grade, entry, next });
       });
-      if (list.children.length) {
-        const heading = element("h3", `Rank ${grade}`, "conference-rank");
-        heading.append(element("span", String(list.children.length), "conference-rank-count"));
-        panel.append(heading, list);
-      }
     }
-    if (panel.querySelector(".conference-list")) fragment.append(panel);
   });
 
-  count.textContent = `${matches} ${matches === 1 ? "conference" : "conferences"}`;
-  if (!matches) {
+  count.textContent = `${matches.length} ${matches.length === 1 ? "conference" : "conferences"}`;
+  if (!matches.length) {
     fragment.append(element("p", "No conferences match your filters.", "panel conference-empty"));
+  } else if (sort.value === "deadline") {
+    matches.sort((a, b) => (a.next?.instant ?? Infinity) - (b.next?.instant ?? Infinity));
+    const panel = element("section", "", "panel conference-category");
+    const list = element("ul", "", "conference-list");
+    matches.forEach(match => list.append(conferenceRow(match, true)));
+    panel.append(element("h2", "Conferences by deadline"), list);
+    fragment.append(panel);
+  } else {
+    for (const [index, category] of conferenceCategories.entries()) {
+      const group = matches.filter(match => match.category === category);
+      if (!group.length) continue;
+      const panel = element("section", "", "panel conference-category");
+      const heading = element("h2", category.field);
+      heading.id = `conference-field-${index}`;
+      panel.setAttribute("aria-labelledby", heading.id);
+      const label = element("p", category.chinese, "conference-chinese");
+      label.lang = "zh";
+      panel.append(heading, label);
+      for (const grade of grades) {
+        const rows = group.filter(match => match.grade === grade);
+        if (!rows.length) continue;
+        const rankHeading = element("h3", `Rank ${grade}`, "conference-rank");
+        rankHeading.append(element("span", String(rows.length), "conference-rank-count"));
+        const list = element("ul", "", "conference-list");
+        rows.forEach(match => list.append(conferenceRow(match)));
+        panel.append(rankHeading, list);
+      }
+      fragment.append(panel);
+    }
   }
   results.replaceChildren(fragment);
 }
@@ -78,7 +138,7 @@ conferenceCategories.forEach(({ field: label }, index) => {
 document.querySelector("#field-total").textContent = conferenceCategories.length;
 const totals = document.querySelector("#rank-totals");
 let total = 0;
-for (const grade of ["A", "B", "C"]) {
+for (const grade of grades) {
   const subtotal = conferenceCategories.reduce((sum, category) => sum + category[grade].length, 0);
   total += subtotal;
   const group = document.createElement("div");
@@ -87,5 +147,29 @@ for (const grade of ["A", "B", "C"]) {
 }
 document.querySelector("#conference-total").textContent = total;
 search.addEventListener("input", renderConferences);
-[field, rank].forEach(control => control.addEventListener("change", renderConferences));
+[field, rank, upcoming, sort].forEach(control => control.addEventListener("change", renderConferences));
 renderConferences();
+
+async function loadDeadlines() {
+  try {
+    const response = await fetch("conference-deadlines.json");
+    if (!response.ok) throw new Error("Deadline data unavailable");
+    const snapshot = await response.json();
+    const syncedAt = new Date(snapshot.syncedAt);
+    if (!Number.isFinite(syncedAt.getTime()) || !snapshot.deadlines) throw new Error("Invalid snapshot");
+    deadlines = snapshot.deadlines;
+    upcoming.disabled = false;
+    sort.disabled = false;
+    const updated = new Intl.DateTimeFormat("en", {
+      dateStyle: "medium",
+      timeStyle: "short",
+      timeZone: "UTC",
+    }).format(syncedAt);
+    syncStatus.textContent = `Last synced ${updated} UTC.`;
+    renderConferences();
+  } catch {
+    syncStatus.textContent = "Deadline data is currently unavailable.";
+  }
+}
+
+loadDeadlines();

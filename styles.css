@@ -233,9 +233,47 @@ h1 {
 .conference-filter-footer {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   justify-content: space-between;
   gap: 8px 16px;
   margin-top: 16px;
+}
+
+.conference-deadline-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.conference-deadline-controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.conference-deadline-controls input {
+  accent-color: var(--accent);
+}
+
+.conference-deadline-controls select {
+  min-height: 36px;
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.conference-source {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.conference-source a {
+  color: var(--accent);
+  text-decoration: underline;
 }
 
 .conference-filter-footer p,
@@ -307,11 +345,31 @@ h1 {
 
 .conference-row-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 12px;
   color: var(--accent);
   font-size: 14px;
   font-weight: 650;
+}
+
+.conference-dates {
+  flex: 0 1 300px;
+  margin: 0;
+  font-size: 14px;
+}
+
+.conference-dates p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.conference-dates time {
+  font-weight: 650;
+}
+
+.conference-dates .conference-row-actions {
+  margin-top: 2px;
 }
 
 @media (max-width: 680px) {

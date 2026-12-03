@@ -20,7 +20,7 @@
     <header class="hero conference-hero">
       <div class="hero-content">
         <h1>Conferences Tracker</h1>
-        <p class="subtitle">Browse venues from the China Computer Federation’s seventh edition (2026) conference directory.</p>
+        <p class="subtitle">Browse CCF-ranked conferences from the 2026 directory and find upcoming submission deadlines.</p>
       </div>
       <aside class="profile-card conference-summary" aria-label="Directory totals">
         <p><strong id="conference-total"></strong> conferences across <strong id="field-total"></strong> fields</p>
@@ -50,8 +50,21 @@
         </label>
       </div>
       <div class="conference-filter-footer">
+        <div class="conference-deadline-controls">
+          <label><input id="conference-upcoming" type="checkbox" disabled> Upcoming Deadlines</label>
+          <label>Sort by
+            <select id="conference-sort" disabled>
+              <option value="directory">CCF field and rank</option>
+              <option value="deadline">Earliest deadline</option>
+            </select>
+          </label>
+        </div>
         <p id="conference-count" role="status"></p>
       </div>
+      <p class="conference-source">
+        Deadline data from <a href="https://github.com/ccfddl/ccf-deadlines">CCFDDL</a>.
+        <span id="conference-sync-status" role="status">Loading deadlines…</span>
+      </p>
       <noscript>Enable JavaScript to browse the conference directory.</noscript>
     </section>
 

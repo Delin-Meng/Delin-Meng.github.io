@@ -1,0 +1,1691 @@
+{
+  "syncedAt": "2026-12-03T07:29:06.488Z",
+  "deadlines": {
+    "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ISCA\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-13 23:59:59",
+          "utc": "2026-12-14T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-12-06 23:59:59",
+          "utc": "2026-12-07T11:59:59.000Z"
+        },
+        "comment": "Industry Track; rebuttal period: February 15-26, 2027",
+        "website": "https://iscaconf.org/isca2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/isca.yml"
+      }
+    ],
+    "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ACM SIGOPS ATC（原 USENIX ATC）\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-19 23:59:59",
+          "utc": "2027-01-20T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://atc.sigops.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/atc.yml"
+      }
+    ],
+    "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"HPDC\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-18 23:59:59",
+          "utc": "2027-01-19T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-11 23:59:59",
+          "utc": "2027-01-12T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://hpdc.sci.utah.edu/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpdc.yml"
+      }
+    ],
+    "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"SPAA\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-29 23:59:59",
+          "utc": "2027-01-30T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-22 23:59:59",
+          "utc": "2027-01-23T11:59:59.000Z"
+        },
+        "comment": "Cycle 2",
+        "website": "https://spaa.acm.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/spaa.yml"
+      }
+    ],
+    "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ICDCS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-13 23:59:59",
+          "utc": "2027-01-14T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-06 23:59:59",
+          "utc": "2027-01-07T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://icdcs2027.icdcs.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/icdcs.yml"
+      }
+    ],
+    "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"SIG-METRICS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-11 23:59:59",
+          "utc": "2027-01-12T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-04 23:59:59",
+          "utc": "2027-01-05T11:59:59.000Z"
+        },
+        "comment": "winter round",
+        "website": "https://www.sigmetrics.org/sigmetrics2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/sigmetrics.yml"
+      }
+    ],
+    "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ICS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-07 23:59:59",
+          "utc": "2026-12-08T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-12-01 23:59:59",
+          "utc": "2026-12-02T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://klab-ai3.github.io/ics2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ics.yml"
+      }
+    ],
+    "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"CF\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-25 23:59:59",
+          "utc": "2027-01-26T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-18 23:59:59",
+          "utc": "2027-01-19T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://www.computingfrontiers.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/cf.yml"
+      }
+    ],
+    "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ETS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-15 23:59:59",
+          "utc": "2026-12-16T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-12-08 23:59:59",
+          "utc": "2026-12-09T11:59:59.000Z"
+        },
+        "comment": "Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision.",
+        "website": "https://www.ets2027.co.uk/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ets.yml"
+      }
+    ],
+    "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"FCCM\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC-12",
+        "submission": {
+          "local": "2027-01-17 23:59:59",
+          "utc": "2027-01-18T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-10 23:59:59",
+          "utc": "2027-01-11T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://www.fccm.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/fccm.yml"
+      }
+    ],
+    "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"CCGRID\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-08 23:59:59",
+          "utc": "2026-12-09T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-12-01 23:59:59",
+          "utc": "2026-12-02T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://hpcclab.org/ccgrid27/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ccgrid.yml"
+      }
+    ],
+    "[\"Computer Networks\",\"SIGCOMM\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-02 23:59:59",
+          "utc": "2027-02-03T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://conferences.sigcomm.org/sigcomm/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/sigcomm.yml"
+      }
+    ],
+    "[\"Computer Networks\",\"CoNEXT\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-04 23:59:00",
+          "utc": "2026-12-05T11:59:00.000Z"
+        },
+        "abstract": {
+          "local": "2026-11-27 23:59:00",
+          "utc": "2026-11-28T11:59:00.000Z"
+        },
+        "comment": "December Cycle",
+        "website": "https://conferences.sigcomm.org/co-next/2027/#!/home",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/conext.yml"
+      },
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-06-04 23:59:59",
+          "utc": "2027-06-05T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-05-28 23:59:59",
+          "utc": "2027-05-29T11:59:59.000Z"
+        },
+        "comment": "June Cycle",
+        "website": "https://conferences.sigcomm.org/co-next/2027/#!/home",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/conext.yml"
+      }
+    ],
+    "[\"Computer Networks\",\"SECON\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-22 23:59:59",
+          "utc": "2026-12-23T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://secon2027.ieee-secon.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/secon.yml"
+      }
+    ],
+    "[\"Computer Networks\",\"MobiSys\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-04 23:59:59",
+          "utc": "2026-12-05T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-11-27 23:59:59",
+          "utc": "2026-11-28T11:59:59.000Z"
+        },
+        "comment": "Acceptance is conditional on shepherding. March 6 is date-only; clock and time zone are repository defaults.",
+        "website": "https://www.sigmobile.org/mobisys/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/mobisys.yml"
+      }
+    ],
+    "[\"Computer Networks\",\"NOSSDAV\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-11 23:59:59",
+          "utc": "2027-01-12T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://nossdav.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/nossdav.yml"
+      }
+    ],
+    "[\"Computer Networks\",\"IMC\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-04-07 23:59:59",
+          "utc": "2027-04-08T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-03-31 23:59:59",
+          "utc": "2027-04-01T11:59:59.000Z"
+        },
+        "comment": "Cycle 2",
+        "website": "https://conferences.sigcomm.org/imc/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/imc.yml"
+      }
+    ],
+    "[\"Computer Networks\",\"ICCCN\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-19 23:59:59",
+          "utc": "2027-02-20T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-02-12 23:59:59",
+          "utc": "2027-02-13T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "http://www.icccn.org/ICCCN27/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/icccn.yml"
+      }
+    ],
+    "[\"Computer Networks\",\"Networking\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-22 23:59:59",
+          "utc": "2027-01-23T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-15 23:59:59",
+          "utc": "2027-01-16T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://networking.ifip.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/networking.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"USENIX Security\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC-12",
+        "submission": {
+          "local": "2027-01-26 23:59:59",
+          "utc": "2027-01-27T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-19 23:59:59",
+          "utc": "2027-01-20T11:59:59.000Z"
+        },
+        "comment": "Cycle 2 Deadline",
+        "website": "https://www.usenix.org/conference/usenixsecurity27",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/uss.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"CSFW\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC-12",
+        "submission": {
+          "local": "2027-01-28 23:59:59",
+          "utc": "2027-01-29T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Winter",
+        "website": "https://www.ieee-security.org/TC/CSF2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/csfw.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"CHES\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-15 23:59:59",
+          "utc": "2027-01-16T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Schedule for TCHES Volume 2027/3",
+        "website": "https://ches.iacr.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ches.yml"
+      },
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-04-15 23:59:59",
+          "utc": "2027-04-16T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Schedule for TCHES Volume 2027/4",
+        "website": "https://ches.iacr.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/ches.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"DSN\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-02 23:59:59",
+          "utc": "2026-12-03T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-11-25 23:59:59",
+          "utc": "2026-11-26T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://dsn2027-berlin.github.io/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dsn.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"SACMAT\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-12 23:59:59",
+          "utc": "2027-02-13T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Second Cycle",
+        "website": "https://www.sacmat.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sacmat.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"ACNS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-21 23:59:59",
+          "utc": "2027-01-22T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Cycle 2 Submission deadline",
+        "website": "https://acns2027.isg.rhul.ac.uk/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/acns.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"AsiaCCS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-11 23:59:59",
+          "utc": "2026-12-12T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "2nd round Deadline",
+        "website": "https://asiaccs2027.cityu.edu.mo/index.html",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"ACISP\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-03-01 23:59:59",
+          "utc": "2027-03-02T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "2nd round Deadline",
+        "website": "https://acisp.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/acisp.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"SEC\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-15 23:59:59",
+          "utc": "2026-12-16T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Full papers",
+        "website": "https://ifipsec.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sec.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"ICDF2C\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC-12",
+        "submission": {
+          "local": "2026-12-15 23:59:59",
+          "utc": "2026-12-16T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Full Paper Submission deadline",
+        "website": "https://icdf2c.eai-conferences.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/icdf2c.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"SecureComm\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-01 23:59:59",
+          "utc": "2027-02-02T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Full Paper Submission deadline (Cycle 1)",
+        "website": "https://securecomm.eai-conferences.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/securecomm.yml"
+      },
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-04-15 23:59:59",
+          "utc": "2027-04-16T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Full Paper Submission deadline (Cycle 2)",
+        "website": "https://securecomm.eai-conferences.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/securecomm.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"PETS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-28 23:59:59",
+          "utc": "2027-03-01T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Issue 4 Paper Submission Deadline",
+        "website": "https://petsymposium.org/cfp27.php",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pets.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"EuroS&P\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC-12",
+        "submission": {
+          "local": "2026-12-02 23:59:59",
+          "utc": "2026-12-03T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-11-25 23:59:59",
+          "utc": "2026-11-26T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://eurosp2027.ieee-security.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/eurosp.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"CODASPY\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-07 23:59:59",
+          "utc": "2026-12-08T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-11-30 23:59:59",
+          "utc": "2026-12-01T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://www.codaspy.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/codaspy.yml"
+      }
+    ],
+    "[\"Network & Information Security\",\"BlockSys\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-31 23:59:59",
+          "utc": "2027-02-01T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Round 2 Submission Deadline",
+        "website": "https://blocksys.info/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/blocksys.yml"
+      }
+    ],
+    "[\"Software Engineering, Systems Software & Programming Languages\",\"OOPSLA\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-04-07 23:59:59",
+          "utc": "2027-04-08T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Submission Deadline Round 2",
+        "website": "https://2027.splashcon.org/track/splashoopsla2027",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/oopsla.yml"
+      }
+    ],
+    "[\"Software Engineering, Systems Software & Programming Languages\",\"ISSTA\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-11 23:59:59",
+          "utc": "2027-01-12T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-08 23:59:59",
+          "utc": "2027-01-09T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://conf.researchr.org/home/issta-2027",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/issta.yml"
+      }
+    ],
+    "[\"Software Engineering, Systems Software & Programming Languages\",\"OSDI\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC",
+        "submission": {
+          "local": "2026-12-08 22:59:59",
+          "utc": "2026-12-08T22:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-12-01 22:59:59",
+          "utc": "2026-12-01T22:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://www.usenix.org/conference/osdi27",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/osdi.yml"
+      }
+    ],
+    "[\"Software Engineering, Systems Software & Programming Languages\",\"ECOOP\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-11 23:59:59",
+          "utc": "2027-02-12T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Submission R2",
+        "website": "https://2027.ecoop.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ecoop.yml"
+      }
+    ],
+    "[\"Software Engineering, Systems Software & Programming Languages\",\"RE\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-03-01 23:59:59",
+          "utc": "2027-03-02T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-02-22 23:59:59",
+          "utc": "2027-02-23T11:59:59.000Z"
+        },
+        "comment": "Research Papers",
+        "website": "https://conf.researchr.org/home/RE-2027",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/re.yml"
+      }
+    ],
+    "[\"Software Engineering, Systems Software & Programming Languages\",\"ICFP\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-25 23:59:59",
+          "utc": "2027-02-26T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://icfp27.sigplan.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icfp.yml"
+      }
+    ],
+    "[\"Software Engineering, Systems Software & Programming Languages\",\"MoDELS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-03-19 23:59:59",
+          "utc": "2027-03-20T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-03-12 23:59:59",
+          "utc": "2027-03-13T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://conf.researchr.org/home/models-2027",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/models.yml"
+      }
+    ],
+    "[\"Software Engineering, Systems Software & Programming Languages\",\"ICSME\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-26 23:59:59",
+          "utc": "2027-02-27T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-02-19 23:59:59",
+          "utc": "2027-02-20T11:59:59.000Z"
+        },
+        "comment": "Research Papers Track",
+        "website": "https://conf.researchr.org/home/icsme-2027",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/icsme.yml"
+      }
+    ],
+    "[\"Software Engineering, Systems Software & Programming Languages\",\"Middleware\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-04 23:59:00",
+          "utc": "2026-12-05T11:59:00.000Z"
+        },
+        "abstract": {
+          "local": "2026-11-27 23:59:00",
+          "utc": "2026-11-28T11:59:00.000Z"
+        },
+        "comment": "Winter cycle",
+        "website": "https://middleware-conf.github.io/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/middleware.yml"
+      },
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-06-04 23:59:59",
+          "utc": "2027-06-05T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-05-28 23:59:59",
+          "utc": "2027-05-29T11:59:59.000Z"
+        },
+        "comment": "Summer cycle",
+        "website": "https://middleware-conf.github.io/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/middleware.yml"
+      }
+    ],
+    "[\"Software Engineering, Systems Software & Programming Languages\",\"HotOS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-01 23:59:59",
+          "utc": "2027-02-02T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://sigops.org/s/conferences/hotos/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/hotos.yml"
+      }
+    ],
+    "[\"Software Engineering, Systems Software & Programming Languages\",\"CC\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-03 23:59:59",
+          "utc": "2026-12-04T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Optional abstract registration: December 1, 2026 (AoE)",
+        "website": "https://conf.researchr.org/home/CC-2027",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/cc.yml"
+      }
+    ],
+    "[\"Software Engineering, Systems Software & Programming Languages\",\"EASE\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-22 23:59:59",
+          "utc": "2027-01-23T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-15 23:59:59",
+          "utc": "2027-01-16T11:59:59.000Z"
+        },
+        "comment": "Research Papers",
+        "website": "https://conf.researchr.org/home/ease-2027",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ease.yml"
+      }
+    ],
+    "[\"Software Engineering, Systems Software & Programming Languages\",\"ISPASS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-18 23:59:59",
+          "utc": "2026-12-19T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-12-11 23:59:59",
+          "utc": "2026-12-12T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://ispass.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/ispass.yml"
+      }
+    ],
+    "[\"Software Engineering, Systems Software & Programming Languages\",\"COMPSAC\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-31 23:59:59",
+          "utc": "2027-02-01T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://ieeecompsac.computer.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/compsac.yml"
+      }
+    ],
+    "[\"Databases, Data Mining & Information Retrieval\",\"SIGIR\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-21 23:59:59",
+          "utc": "2027-01-22T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-14 23:59:59",
+          "utc": "2027-01-15T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://sigir2027.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sigir.yml"
+      }
+    ],
+    "[\"Databases, Data Mining & Information Retrieval\",\"VLDB\"]": [
+      {
+        "year": 2027,
+        "timezone": "PT",
+        "submission": {
+          "local": "2027-01-01 17:00:00",
+          "utc": "2027-01-02T01:00:00.000Z"
+        },
+        "abstract": {
+          "local": "2026-12-25 17:00:00",
+          "utc": "2026-12-26T01:00:00.000Z"
+        },
+        "comment": null,
+        "website": "https://www.vldb.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/vldb.yml"
+      },
+      {
+        "year": 2027,
+        "timezone": "PT",
+        "submission": {
+          "local": "2027-02-01 17:00:00",
+          "utc": "2027-02-02T01:00:00.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-25 17:00:00",
+          "utc": "2027-01-26T01:00:00.000Z"
+        },
+        "comment": null,
+        "website": "https://www.vldb.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/vldb.yml"
+      },
+      {
+        "year": 2027,
+        "timezone": "PT",
+        "submission": {
+          "local": "2027-03-01 17:00:00",
+          "utc": "2027-03-02T01:00:00.000Z"
+        },
+        "abstract": {
+          "local": "2027-02-25 17:00:00",
+          "utc": "2027-02-26T01:00:00.000Z"
+        },
+        "comment": null,
+        "website": "https://www.vldb.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/vldb.yml"
+      }
+    ],
+    "[\"Databases, Data Mining & Information Retrieval\",\"PODS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-10 23:59:59",
+          "utc": "2026-12-11T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-12-03 23:59:59",
+          "utc": "2026-12-04T11:59:59.000Z"
+        },
+        "comment": "Second Submission Cycle",
+        "website": "https://2027.sigmod.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pods.yml"
+      }
+    ],
+    "[\"Databases, Data Mining & Information Retrieval\",\"ICDM\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-06-06 23:59:59",
+          "utc": "2027-06-07T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Full papers; dates are tentative and subject to change",
+        "website": "https://icdm2027-website.onrender.com/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/icdm.yml"
+      }
+    ],
+    "[\"Databases, Data Mining & Information Retrieval\",\"APWeb\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-03-09 23:59:59",
+          "utc": "2027-03-10T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://conferences.sigappfr.org/apweb2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/apweb.yml"
+      },
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-05-14 23:59:59",
+          "utc": "2027-05-15T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://conferences.sigappfr.org/apweb2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/apweb.yml"
+      }
+    ],
+    "[\"Databases, Data Mining & Information Retrieval\",\"ESWC\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-17 23:59:59",
+          "utc": "2026-12-18T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-12-10 23:59:59",
+          "utc": "2026-12-11T11:59:59.000Z"
+        },
+        "comment": "Research track; rebuttal period January 26-29, 2027",
+        "website": "https://2027.eswc-conferences.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/eswc.yml"
+      }
+    ],
+    "[\"Databases, Data Mining & Information Retrieval\",\"MDM\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-25 23:59:59",
+          "utc": "2027-01-26T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://mdm2027.github.io/index.html",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/mdm.yml"
+      }
+    ],
+    "[\"Databases, Data Mining & Information Retrieval\",\"PAKDD\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-04 23:59:59",
+          "utc": "2026-12-05T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://www.pakdd2027.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/pakdd.yml"
+      }
+    ],
+    "[\"Computer Science Theory\",\"CAV\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-20 23:59:59",
+          "utc": "2027-01-21T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://conferences.i-cav.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cav.yml"
+      }
+    ],
+    "[\"Computer Science Theory\",\"LICS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-21 23:59:59",
+          "utc": "2027-01-22T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-14 23:59:59",
+          "utc": "2027-01-15T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://lics.siglog.org/lics27/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/lics.yml"
+      }
+    ],
+    "[\"Computer Science Theory\",\"SoCG\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-02 23:59:59",
+          "utc": "2026-12-03T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Submission registration: November 25, 2026, 23:59 AoE",
+        "website": "https://cgweek27.computational-geometry.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/socg.yml"
+      }
+    ],
+    "[\"Computer Science Theory\",\"CCC\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-05 23:59:59",
+          "utc": "2027-02-06T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://computationalcomplexity.org/Archive/2027/cfp.html",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/ccc.yml"
+      }
+    ],
+    "[\"Computer Science Theory\",\"CADE\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-22 23:59:59",
+          "utc": "2027-02-23T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-02-15 23:59:59",
+          "utc": "2027-02-16T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://fscd-cade.science.ru.nl/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/cade.yml"
+      }
+    ],
+    "[\"Computer Science Theory\",\"SAT\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-22 23:59:59",
+          "utc": "2027-02-23T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-02-15 23:59:59",
+          "utc": "2027-02-16T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://satisfiability.org/SAT27/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/sat.yml"
+      }
+    ],
+    "[\"Computer Science Theory\",\"FSCD（原RTA）\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-04-26 23:59:59",
+          "utc": "2027-04-27T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-04-19 23:59:59",
+          "utc": "2027-04-20T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://fscd-cade.science.ru.nl/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/fscd.yml"
+      }
+    ],
+    "[\"Computer Graphics & Multimedia\",\"SIGGRAPH\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC+0",
+        "submission": {
+          "local": "2027-01-28 22:00:00",
+          "utc": "2027-01-28T22:00:00.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-21 22:00:00",
+          "utc": "2027-01-21T22:00:00.000Z"
+        },
+        "comment": "Submissions form & conflicts / paper deadline (upload deadline Jan 29)",
+        "website": "https://s2027.siggraph.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sig.yml"
+      }
+    ],
+    "[\"Computer Graphics & Multimedia\",\"ICMR\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC-12",
+        "submission": {
+          "local": "2027-01-31 23:59:59",
+          "utc": "2027-02-01T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://www.icmr2027.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icmr.yml"
+      }
+    ],
+    "[\"Computer Graphics & Multimedia\",\"EuroVis\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-02 23:59:59",
+          "utc": "2026-12-03T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-11-23 23:59:59",
+          "utc": "2026-11-24T11:59:59.000Z"
+        },
+        "comment": "Full papers",
+        "website": "https://eurovis27.github.io/web/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/eurovis.yml"
+      }
+    ],
+    "[\"Computer Graphics & Multimedia\",\"ICME\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-30 23:59:59",
+          "utc": "2026-12-31T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://2027.ieeeicme.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml"
+      }
+    ],
+    "[\"Computer Graphics & Multimedia\",\"SPM\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-07 23:59:59",
+          "utc": "2027-02-08T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-31 23:59:59",
+          "utc": "2027-02-01T11:59:59.000Z"
+        },
+        "comment": "First review notification: Mar 26, 2027; revised paper due: Apr 23, 2027",
+        "website": "https://spmconf2027.github.io/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/spm.yml"
+      }
+    ],
+    "[\"Computer Graphics & Multimedia\",\"INTER-SPEECH\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC+0",
+        "submission": {
+          "local": "2027-02-10 11:59:59",
+          "utc": "2027-02-10T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Regular papers; rebuttal April 13-20. Date-only milestones use AoE end-of-day convention, converted to UTC.",
+        "website": "https://interspeech2027.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/interspeech.yml"
+      }
+    ],
+    "[\"Computer Graphics & Multimedia\",\"CASAXR（原CASA）\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC+0",
+        "submission": {
+          "local": "2027-02-04 23:59:59",
+          "utc": "2027-02-04T23:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://www.cgs-network.org/casaxr27/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/casa.yml"
+      }
+    ],
+    "[\"Computer Graphics & Multimedia\",\"CGI\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC",
+        "submission": {
+          "local": "2027-04-21 11:59:59",
+          "utc": "2027-04-21T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Regular conference papers (LNCS proceedings track)",
+        "website": "https://cgs-network.org/cgi27/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/cgi.yml"
+      }
+    ],
+    "[\"Computer Graphics & Multimedia\",\"GMP\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC",
+        "submission": {
+          "local": "2026-12-21 23:59:59",
+          "utc": "2026-12-21T23:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-12-14 23:59:59",
+          "utc": "2026-12-14T23:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://gmp-conference-2027.github.io/gmp2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/gmp.yml"
+      }
+    ],
+    "[\"Computer Graphics & Multimedia\",\"ICIP\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-03-31 23:59:59",
+          "utc": "2027-04-01T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://2027.ieeeicip.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icip.yml"
+      }
+    ],
+    "[\"Computer Graphics & Multimedia\",\"SMI\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-03-08 23:59:59",
+          "utc": "2027-03-09T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-03-01 23:59:59",
+          "utc": "2027-03-02T11:59:59.000Z"
+        },
+        "comment": "Abstract submission is a soft deadline",
+        "website": "https://smiconf.github.io/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/smi.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"ACL\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC-12",
+        "submission": {
+          "local": "2027-01-04 23:59:59",
+          "utc": "2027-01-05T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "ARR Submission",
+        "website": "https://2027.aclweb.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"ICML\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-22 23:59:59",
+          "utc": "2027-01-23T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-14 23:59:59",
+          "utc": "2027-01-15T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://icml.cc/Conferences/2027",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"COLT\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-29 23:59:59",
+          "utc": "2027-01-30T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Expected rebuttal March 29 - April 2; author notification on or before May 3.",
+        "website": "https://learningtheory.org/colt2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"ECAI\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-04-14 23:59:59",
+          "utc": "2027-04-15T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://ecai2027.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"ICAPS\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC-12",
+        "submission": {
+          "local": "2026-12-14 23:59:59",
+          "utc": "2026-12-15T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2026-12-07 23:59:59",
+          "utc": "2026-12-08T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://icaps27.icaps-conference.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"COLING\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC-12",
+        "submission": {
+          "local": "2026-12-23 23:59:59",
+          "utc": "2026-12-24T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Commitment deadline for long research papers reviewed by ARR",
+        "website": "https://2027.coling-iccl.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"KR\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-04-28 23:59:59",
+          "utc": "2027-04-29T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-04-23 23:59:59",
+          "utc": "2027-04-24T11:59:59.000Z"
+        },
+        "comment": "Main track; author response period: June 15-18, 2027",
+        "website": "https://kr.org/KR2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"AAMAS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2026-12-11 23:59:59",
+          "utc": "2026-12-12T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "AAAI fast track; eligible AAAI-27 Main Technical Track resubmissions only",
+        "website": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"NAACL\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC-12",
+        "submission": {
+          "local": "2026-12-23 23:59:59",
+          "utc": "2026-12-24T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "NAACL commitment after ARR meta-reviews; reviewed papers only",
+        "website": "https://2027.naacl.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"IJCAI\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-11 23:59:59",
+          "utc": "2027-01-12T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-04 23:59:59",
+          "utc": "2027-01-05T11:59:59.000Z"
+        },
+        "comment": "Separate satellite event: August 15-17, 2027, Hengqin, China",
+        "website": "https://2027.ijcai.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"GECCO\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-25 23:59:59",
+          "utc": "2027-01-26T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-18 23:59:59",
+          "utc": "2027-01-19T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://gecco-2027.sigevo.org/HomePage",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"IROS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-03-01 23:59:59",
+          "utc": "2027-03-02T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Paper submission deadline: March 1, 2027; exact cutoff time and timezone not specified on the official IEEE RAS event page",
+        "website": "https://2027.ieee-iros.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"ICDAR\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-03-05 23:59:59",
+          "utc": "2027-03-06T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-02-26 23:59:59",
+          "utc": "2027-02-27T11:59:59.000Z"
+        },
+        "comment": "Conference track",
+        "website": "https://icdar2027.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"ICPR\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-03-08 23:59:59",
+          "utc": "2027-03-09T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-03-01 23:59:59",
+          "utc": "2027-03-02T11:59:59.000Z"
+        },
+        "comment": "All dates tentative; March 1 is paper registration; author rebuttal May 17 (provisional, cutoff unspecified)",
+        "website": "https://www.icpr2027.com/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"IJCB\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-04-10 23:59:59",
+          "utc": "2027-04-11T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://ijcb2027.ieee-biometrics.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"IJCNN\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC-12",
+        "submission": {
+          "local": "2027-01-31 23:59:59",
+          "utc": "2027-02-01T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://ijcnn.org/2027",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml"
+      }
+    ],
+    "[\"Artificial Intelligence\",\"IEEE CEC\"]": [
+      {
+        "year": 2027,
+        "timezone": "UTC-12",
+        "submission": {
+          "local": "2027-02-28 23:59:59",
+          "utc": "2027-03-01T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://ieeecec.org/2027",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml"
+      }
+    ],
+    "[\"Human–Computer Interaction & Ubiquitous Computing\",\"UIST\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-04-07 23:59:59",
+          "utc": "2027-04-08T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-03-31 23:59:59",
+          "utc": "2027-04-01T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://uist.acm.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/uist.yml"
+      }
+    ],
+    "[\"Human–Computer Interaction & Ubiquitous Computing\",\"MobileHCI\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-17 23:59:59",
+          "utc": "2027-02-18T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-02-10 23:59:59",
+          "utc": "2027-02-11T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://mobilehci.acm.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/mobilehci.yml"
+      }
+    ],
+    "[\"Human–Computer Interaction & Ubiquitous Computing\",\"ICWSM\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-15 23:59:59",
+          "utc": "2027-01-16T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "3rd Full-paper Deadline",
+        "website": "https://www.icwsm.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icwsm.yml"
+      }
+    ],
+    "[\"Human–Computer Interaction & Ubiquitous Computing\",\"DIS\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-18 23:59:59",
+          "utc": "2027-01-19T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-11 23:59:59",
+          "utc": "2027-01-12T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://dis.acm.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/dis.yml"
+      }
+    ],
+    "[\"Human–Computer Interaction & Ubiquitous Computing\",\"GI\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-05 23:59:59",
+          "utc": "2027-02-06T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": null,
+        "website": "https://conferences.graphicsinterface.org/2027",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/gi.yml"
+      }
+    ],
+    "[\"Human–Computer Interaction & Ubiquitous Computing\",\"IEEE World Haptics Conference\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-05 23:59:59",
+          "utc": "2027-02-06T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-29 23:59:59",
+          "utc": "2027-01-30T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://2027.worldhaptics.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/whc.yml"
+      }
+    ],
+    "[\"Human–Computer Interaction & Ubiquitous Computing\",\"INTERACT\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-02-01 23:59:59",
+          "utc": "2027-02-02T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-25 23:59:59",
+          "utc": "2027-01-26T11:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://interact2027.org/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/interact.yml"
+      }
+    ],
+    "[\"Human–Computer Interaction & Ubiquitous Computing\",\"IDC\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-25 23:59:59",
+          "utc": "2027-01-26T11:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-01-18 23:59:59",
+          "utc": "2027-01-19T11:59:59.000Z"
+        },
+        "comment": "Full and Short Papers; abstract deadline includes author information",
+        "website": "https://idc.acm.org/2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/idc.yml"
+      }
+    ],
+    "[\"Interdisciplinary & Emerging Areas\",\"ISMB\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-01-14 23:59:00",
+          "utc": "2027-01-15T11:59:00.000Z"
+        },
+        "abstract": null,
+        "comment": "Proceedings; conditional acceptance: March 2, 2027; revised papers due: March 18, 2027, 23:59 AoE; no extensions to submission or revision deadlines",
+        "website": "https://www.iscb.org/ismbeccb2027/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/ismb.yml"
+      }
+    ],
+    "[\"Interdisciplinary & Emerging Areas\",\"MICCAI\"]": [
+      {
+        "year": 2027,
+        "timezone": "PT",
+        "submission": {
+          "local": "2027-02-25 23:59:59",
+          "utc": "2027-02-26T07:59:59.000Z"
+        },
+        "abstract": {
+          "local": "2027-02-11 23:59:59",
+          "utc": "2027-02-12T07:59:59.000Z"
+        },
+        "comment": null,
+        "website": "https://conferences.miccai.org/2027/en/",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/miccai.yml"
+      }
+    ],
+    "[\"Interdisciplinary & Emerging Areas\",\"ICIC\"]": [
+      {
+        "year": 2027,
+        "timezone": "AoE",
+        "submission": {
+          "local": "2027-03-15 23:59:59",
+          "utc": "2027-03-16T11:59:59.000Z"
+        },
+        "abstract": null,
+        "comment": "Regular papers; rebuttal notification April 15, 2027",
+        "website": "http://ic-icc.cn/2027/index.php",
+        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/icic.yml"
+      }
+    ]
+  }
+}

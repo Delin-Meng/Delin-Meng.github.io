@@ -1,0 +1,60 @@
+name: Sync conference deadlines and deploy Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ccfddl/ccf-deadlines
+          ref: main
+          path: upstream-ccfddl
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Sync CCFDDL data
+        run: |
+          npm install --prefix "$RUNNER_TEMP/ccfddl-tools" --ignore-scripts --no-audit --no-fund yaml@2.8.3
+          NODE_PATH="$RUNNER_TEMP/ccfddl-tools/node_modules" node tools/sync-conference-deadlines.cjs upstream-ccfddl
+      - name: Assemble static site
+        run: |
+          mkdir public
+          cp ./*.html ./*.css ./*.js conference-deadlines.json ccfddl-license.txt public/
+          cp -r imgs public/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
