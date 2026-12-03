@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-03T07:38:13.780Z",
+  "syncedAt": "2026-12-03T07:52:22.088Z",
   "deadlines": {
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ISCA\"]": [
       {
@@ -20,7 +20,7 @@
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/isca.yml"
       }
     ],
-    "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ACM SIGOPS ATC（原 USENIX ATC）\"]": [
+    "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ACM SIGOPS ATC (formerly USENIX ATC)\"]": [
       {
         "year": 2027,
         "place": "Rennes, France",
@@ -1205,7 +1205,7 @@
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/sat.yml"
       }
     ],
-    "[\"Computer Science Theory\",\"FSCD（原RTA）\"]": [
+    "[\"Computer Science Theory\",\"FSCD (formerly RTA)\"]": [
       {
         "year": 2027,
         "place": "Nijmegen, Netherlands",
@@ -1329,7 +1329,7 @@
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/interspeech.yml"
       }
     ],
-    "[\"Computer Graphics & Multimedia\",\"CASAXR（原CASA）\"]": [
+    "[\"Computer Graphics & Multimedia\",\"CASAXR (formerly CASA)\"]": [
       {
         "year": 2027,
         "place": "Xi'an, China",

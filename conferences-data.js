@@ -13,7 +13,7 @@ const conferenceCategories = [
       ["SC","International Conference for High Performance Computing, Networking, Storage, and Analysis","IEEE","http://dblp.uni-trier.de/db/conf/sc/"],
       ["ASPLOS","International Conference on Architectural Support for Programming Languages and Operating Systems","ACM","http://dblp.uni-trier.de/db/conf/asplos/"],
       ["ISCA","International Symposium on Computer Architecture","IEEE/ACM","http://dblp.uni-trier.de/db/conf/isca/"],
-      ["ACM SIGOPS ATC（原 USENIX ATC）","ACM SIGOPS Annual Technical Conference","ACM","http://dblp.uni-trier.de/db/conf/usenix/index.html"],
+      ["ACM SIGOPS ATC (formerly USENIX ATC)","ACM SIGOPS Annual Technical Conference","ACM","http://dblp.uni-trier.de/db/conf/usenix/index.html"],
       ["EuroSys","European Conference on Computer Systems","ACM","http://dblp.uni-trier.de/db/conf/eurosys/"],
       ["HPDC","The International ACM Symposium on High-Performance Parallel and Distributed Computing","IEEE","http://dblp.uni-trier.de/db/conf/hpdc/"]
     ],
@@ -314,7 +314,7 @@ const conferenceCategories = [
       ["DSAA","IEEE International Conference on Data Science and Advanced Analytics","IEEE","https://dblp.uni-trier.de/db/conf/dsaa/"],
       ["ICTAC","International Colloquium on Theoretical Aspects of Computing","Springer","http://dblp.uni-trier.de/db/conf/ictac/"],
       ["IPCO","International Conference on Integer Programming and Combinatorial Optimization","Springer","http://dblp.uni-trier.de/db/conf/ipco/"],
-      ["FSCD（原RTA）","International Conference on Formal Structures for Computation and Deduction","Dagstuhl Leibniz LIPIcs","http://dblp.uni-trier.de/db/conf/rta/"],
+      ["FSCD (formerly RTA)","International Conference on Formal Structures for Computation and Deduction","Dagstuhl Leibniz LIPIcs","http://dblp.uni-trier.de/db/conf/rta/"],
       ["ISAAC","International Symposium on Algorithms and Computation","Springer","http://dblp.uni-trier.de/db/conf/isaac/"],
       ["MFCS","International Conference on Mathematical Foundations of Computer Science","Springer","http://dblp.uni-trier.de/db/conf/mfcs/"],
       ["STACS","Symposium on Theoretical Aspects of Computer Science","Springer","http://dblp.uni-trier.de/db/conf/stacs/"],
@@ -327,7 +327,7 @@ const conferenceCategories = [
     A: [
       ["ACM MM","ACM International Conference on Multimedia","ACM","http://dblp.uni-trier.de/db/conf/mm/"],
       ["SIGGRAPH","ACM Special Interest Group on Computer Graphics","ACM","http://dblp.uni-trier.de/db/conf/siggraph/index.html"],
-      ["VR","IEEE Conference on Virtual Reality and 3D User Interfaces （原 IEEE Virtual Reality ）","IEEE","http://dblp.uni-trier.de/db/conf/vr/"],
+      ["VR","IEEE Conference on Virtual Reality and 3D User Interfaces (formerly IEEE Virtual Reality)","IEEE","http://dblp.uni-trier.de/db/conf/vr/"],
       ["IEEE VIS","IEEE Visualization Conference","IEEE","http://dblp.uni-trier.de/db/conf/visualization/index.html"]
     ],
     B: [
@@ -348,7 +348,7 @@ const conferenceCategories = [
     ],
     C: [
       ["VRST","ACM Symposium on Virtual Reality Software and Technology","ACM","http://dblp2.uni-trier.de/db/conf/vrst/"],
-      ["CASAXR（原CASA）","International Conference on Computer Animation, Social Agents, and Extended Reality （原 International Conference on Computer Animation and Social Agents ）","Wiley","http://dblp.uni-trier.de/db/conf/ca/"],
+      ["CASAXR (formerly CASA)","International Conference on Computer Animation, Social Agents, and Extended Reality (formerly International Conference on Computer Animation and Social Agents)","Wiley","http://dblp.uni-trier.de/db/conf/ca/"],
       ["CGI","Computer Graphics International","Springer","http://dblp.uni-trier.de/db/conf/cgi/"],
       ["GMP","Geometric Modeling and Processing","Elsevier","http://dblp.uni-trier.de/db/conf/gmp/"],
       ["PacificVis","IEEE Pacific Visualization Symposium","IEEE","http://dblp.uni-trier.de/db/conf/apvis/"],
@@ -459,7 +459,7 @@ const conferenceCategories = [
     field: "Interdisciplinary & Emerging Areas",
     chinese: "交叉/综合/新兴",
     A: [
-      ["WWW","The Web Conference （原 International World Wide Web Conference ）","ACM","http://dblp.uni-trier.de/db/conf/www/"],
+      ["WWW","The Web Conference (formerly International World Wide Web Conference)","ACM","http://dblp.uni-trier.de/db/conf/www/"],
       ["RTSS","IEEE Real-Time Systems Symposium","IEEE","http://dblp.uni-trier.de/db/conf/rtss/"]
     ],
     B: [
