@@ -3,8 +3,6 @@ const field = document.querySelector("#conference-field");
 const rank = document.querySelector("#conference-rank");
 const bk21Filter = document.querySelector("#conference-bk21");
 const upcoming = document.querySelector("#conference-upcoming");
-const sort = document.querySelector("#conference-sort");
-const deadlineSort = document.querySelector("#conference-sort-deadline");
 const results = document.querySelector("#conference-results");
 const count = document.querySelector("#conference-count");
 const syncStatus = document.querySelector("#conference-sync-status");
@@ -38,10 +36,10 @@ function nextDeadline(venueKey, now) {
   }, null);
 }
 
-function conferenceRow({ entry: [abbr, name, publisher, url, bk21], next, event, category, grade }, sorted = false) {
+function conferenceRow({ entry: [abbr, name, publisher, url, bk21], next, event, category, grade }) {
   const row = element("li", "", "conference-row");
   const details = element("div", "", "conference-details");
-  const title = element("h4", abbr || name);
+  const title = element("h4", abbr?.replace(/^[^(]+/, initial => initial.toUpperCase()) || name);
   const heading = element("div", "", "conference-row-heading");
   heading.append(title, element("span", `CCF ${grade}`, "conference-badge conference-badge-ccf"));
   if (bk21) {
@@ -59,9 +57,7 @@ function conferenceRow({ entry: [abbr, name, publisher, url, bk21], next, event,
     }
   }
   details.append(element("span", publisher, "conference-publisher"));
-  if (sorted) {
-    details.append(element("p", category.field, "conference-publisher"));
-  }
+  details.append(element("p", category.field, "conference-publisher"));
 
   const actions = element("div", "", "conference-row-actions");
   if (url) {
@@ -135,39 +131,17 @@ function renderConferences() {
   count.textContent = `${matches.length} ${matches.length === 1 ? "conference" : "conferences"}`;
   if (!matches.length) {
     fragment.append(element("p", "No conferences match your filters.", "panel conference-empty"));
-  } else if (sort.value !== "directory") {
-    const byDeadline = sort.value === "deadline";
+  } else {
+    const byDeadline = upcoming.checked;
     matches.sort((a, b) => {
-      const deadlineOrder = byDeadline ? (a.next?.instant ?? Infinity) - (b.next?.instant ?? Infinity) : 0;
+      const deadlineOrder = byDeadline ? a.next.instant - b.next.instant : 0;
       return deadlineOrder || abbreviationOrder.compare(a.entry[0] || a.entry[1], b.entry[0] || b.entry[1]);
     });
     const panel = element("section", "", "panel conference-category");
     const list = element("ul", "", "conference-list");
-    matches.forEach(match => list.append(conferenceRow(match, true)));
+    matches.forEach(match => list.append(conferenceRow(match)));
     panel.append(element("h2", byDeadline ? "Conferences by deadline" : "Conferences A–Z"), list);
     fragment.append(panel);
-  } else {
-    for (const [index, category] of conferenceCategories.entries()) {
-      const group = matches.filter(match => match.category === category);
-      if (!group.length) continue;
-      const panel = element("section", "", "panel conference-category");
-      const heading = element("h2", category.field);
-      heading.id = `conference-field-${index}`;
-      panel.setAttribute("aria-labelledby", heading.id);
-      const label = element("p", category.chinese, "conference-chinese");
-      label.lang = "zh";
-      panel.append(heading, label);
-      for (const grade of grades) {
-        const rows = group.filter(match => match.grade === grade);
-        if (!rows.length) continue;
-        const rankHeading = element("h3", `Rank ${grade}`, "conference-rank");
-        rankHeading.append(element("span", String(rows.length), "conference-rank-count"));
-        const list = element("ul", "", "conference-list");
-        rows.forEach(match => list.append(conferenceRow(match)));
-        panel.append(rankHeading, list);
-      }
-      fragment.append(panel);
-    }
   }
   results.replaceChildren(fragment);
 }
@@ -187,7 +161,7 @@ for (const grade of grades) {
 }
 document.querySelector("#conference-total").textContent = total;
 search.addEventListener("input", renderConferences);
-[field, rank, bk21Filter, upcoming, sort].forEach(control => control.addEventListener("change", renderConferences));
+[field, rank, bk21Filter, upcoming].forEach(control => control.addEventListener("change", renderConferences));
 renderConferences();
 
 async function loadDeadlines() {
@@ -200,7 +174,6 @@ async function loadDeadlines() {
     deadlines = snapshot.deadlines;
     events = snapshot.events || {};
     upcoming.disabled = false;
-    deadlineSort.disabled = false;
     const updated = new Intl.DateTimeFormat("en", {
       dateStyle: "medium",
       timeStyle: "short",
