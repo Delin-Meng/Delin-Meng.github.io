@@ -69,6 +69,20 @@ function publishedText(value) {
     : null;
 }
 
+function conferenceLocation(value) {
+  const place = publishedText(value);
+  if (!place) return null;
+
+  return place
+    .replace(/\bTaiwan\b(?:,\s*China\b)?/gi, "China")
+    .replace(/\bSouth[\s-]+Korea\b/gi, "Republic of Korea")
+    .replace(/\bSan Jose,\s*CA$/i, "San Jose, California, USA")
+    .replace(/,\s*(California|Colorado|Utah)$/i, ", $1, USA")
+    .replace(/,\s*Scotland$/i, ", Scotland, UK")
+    .replace(/^Mexico City$/i, "Mexico City, Mexico")
+    .replace(/,\s*United State$/i, ", USA");
+}
+
 function eventEnd(date, year) {
   const months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
   const range = [...(date || "").matchAll(/\b(Jan\w*|Feb\w*|Mar\w*|Apr\w*|May|Jun\w*|Jul\w*|Aug\w*|Sep\w*|Oct\w*|Nov\w*|Dec\w*)\.?\s+(\d{1,2})(?:\s*[-–—]\s*(\d{1,2}))?(?!\d)/gi)];
@@ -97,7 +111,7 @@ for (const [index, category] of categories.entries()) {
     for (const { year, link, place, date, timezone, timeline } of entry.confs || []) {
       const event = {
         year,
-        place: publishedText(place),
+        place: conferenceLocation(place),
         eventDates: publishedText(date),
         website: typeof link === "string" && /^https?:\/\//i.test(link) ? link : null,
         source: entry.source,

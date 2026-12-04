@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-03T08:52:28.805Z",
+  "syncedAt": "2026-12-04T01:48:14.250Z",
   "deadlines": {
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ISCA\"]": [
       {
@@ -432,25 +432,6 @@
         "comment": "Schedule for TCHES Volume 2027/4"
       }
     ],
-    "[\"Network & Information Security\",\"DSN\"]": [
-      {
-        "year": 2027,
-        "place": "Berlin, Germany",
-        "eventDates": "June 22-25, 2027",
-        "website": "https://dsn2027-berlin.github.io/",
-        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dsn.yml",
-        "timezone": "AoE",
-        "submission": {
-          "local": "2026-12-02 23:59:59",
-          "utc": "2026-12-03T11:59:59.000Z"
-        },
-        "abstract": {
-          "local": "2026-11-25 23:59:59",
-          "utc": "2026-11-26T11:59:59.000Z"
-        },
-        "comment": null
-      }
-    ],
     "[\"Network & Information Security\",\"SACMAT\"]": [
       {
         "year": 2027,
@@ -591,25 +572,6 @@
         },
         "abstract": null,
         "comment": "Issue 4 Paper Submission Deadline"
-      }
-    ],
-    "[\"Network & Information Security\",\"EuroS&P\"]": [
-      {
-        "year": 2027,
-        "place": "Madrid, Spain",
-        "eventDates": "July 5 - 9, 2027",
-        "website": "https://eurosp2027.ieee-security.org/",
-        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/eurosp.yml",
-        "timezone": "UTC-12",
-        "submission": {
-          "local": "2026-12-02 23:59:59",
-          "utc": "2026-12-03T11:59:59.000Z"
-        },
-        "abstract": {
-          "local": "2026-11-25 23:59:59",
-          "utc": "2026-11-26T11:59:59.000Z"
-        },
-        "comment": null
       }
     ],
     "[\"Network & Information Security\",\"CODASPY\"]": [
@@ -1135,22 +1097,6 @@
         "comment": null
       }
     ],
-    "[\"Computer Science Theory\",\"SoCG\"]": [
-      {
-        "year": 2027,
-        "place": "Bengaluru, India",
-        "eventDates": "June 21-25, 2027",
-        "website": "https://cgweek27.computational-geometry.org/",
-        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/socg.yml",
-        "timezone": "AoE",
-        "submission": {
-          "local": "2026-12-02 23:59:59",
-          "utc": "2026-12-03T11:59:59.000Z"
-        },
-        "abstract": null,
-        "comment": "Submission registration: November 25, 2026, 23:59 AoE"
-      }
-    ],
     "[\"Computer Science Theory\",\"CCC\"]": [
       {
         "year": 2027,
@@ -1227,7 +1173,7 @@
     "[\"Computer Graphics & Multimedia\",\"SIGGRAPH\"]": [
       {
         "year": 2027,
-        "place": "Anaheim, California",
+        "place": "Anaheim, California, USA",
         "eventDates": "August 8 - 12, 2027",
         "website": "https://s2027.siggraph.org/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sig.yml",
@@ -1257,25 +1203,6 @@
         },
         "abstract": null,
         "comment": null
-      }
-    ],
-    "[\"Computer Graphics & Multimedia\",\"EuroVis\"]": [
-      {
-        "year": 2027,
-        "place": "Stuttgart, Germany",
-        "eventDates": "May 31-June 4, 2027",
-        "website": "https://eurovis27.github.io/web/",
-        "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/eurovis.yml",
-        "timezone": "AoE",
-        "submission": {
-          "local": "2026-12-02 23:59:59",
-          "utc": "2026-12-03T11:59:59.000Z"
-        },
-        "abstract": {
-          "local": "2026-11-23 23:59:59",
-          "utc": "2026-11-24T11:59:59.000Z"
-        },
-        "comment": "Full papers"
       }
     ],
     "[\"Computer Graphics & Multimedia\",\"ICME\"]": [
@@ -1749,7 +1676,7 @@
     "[\"Human–Computer Interaction & Ubiquitous Computing\",\"ICWSM\"]": [
       {
         "year": 2027,
-        "place": "Edinburgh, Scotland",
+        "place": "Edinburgh, Scotland, UK",
         "eventDates": null,
         "website": "https://www.icwsm.org/2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icwsm.yml",
@@ -1938,7 +1865,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"DAC\"]": [
       {
         "year": 2027,
-        "place": "San Jose, CA",
+        "place": "San Jose, California, USA",
         "eventDates": "July 11-14, 2027",
         "website": "https://dac.com/2027/authors/call-for-contributions",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/dac.yml",
@@ -1948,7 +1875,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"HPCA\"]": [
       {
         "year": 2027,
-        "place": "Salt Lake City, Utah",
+        "place": "Salt Lake City, Utah, USA",
         "eventDates": "March 20-24, 2027",
         "website": "https://conf.researchr.org/home/hpca-2027",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/hpca.yml",
@@ -2108,7 +2035,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"RTAS\"]": [
       {
         "year": 2027,
-        "place": "Boulder, Colorado",
+        "place": "Boulder, Colorado, USA",
         "eventDates": "May 17-20, 2027",
         "website": "https://2027.rtas.org/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/rtas.yml",
@@ -2168,7 +2095,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ATS\"]": [
       {
         "year": 2026,
-        "place": "Kaohsiung, Taiwan",
+        "place": "Kaohsiung, China",
         "eventDates": "December 1-3, 2026",
         "website": "https://www.ats2026.tw/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ats.yml",
@@ -2208,7 +2135,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ISPD\"]": [
       {
         "year": 2027,
-        "place": "Taipei, Taiwan",
+        "place": "Taipei, China",
         "eventDates": "March 30 - April 2, 2027",
         "website": "https://ispd.cc/ispd2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ispd.yml",
@@ -2514,7 +2441,7 @@
     "[\"Network & Information Security\",\"PKC\"]": [
       {
         "year": 2027,
-        "place": "Taipei, Taiwan",
+        "place": "Taipei, China",
         "eventDates": "March 1-4, 2027",
         "website": "https://pkc.iacr.org/2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pkc.yml",
@@ -2574,7 +2501,7 @@
     "[\"Network & Information Security\",\"DFRWS\"]": [
       {
         "year": 2027,
-        "place": "Edinburgh, Scotland",
+        "place": "Edinburgh, Scotland, UK",
         "eventDates": "March 30 - April 2, 2027",
         "website": "https://dfrws.org/conferences/dfceurope2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/dfrws.yml",
@@ -2704,7 +2631,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"POPL\"]": [
       {
         "year": 2027,
-        "place": "Mexico City",
+        "place": "Mexico City, Mexico",
         "eventDates": "January 13-15, 2027",
         "website": "https://popl27.sigplan.org/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/popl.yml",
@@ -3382,7 +3309,7 @@
     "[\"Computer Graphics & Multimedia\",\"SIGGRAPH\"]": [
       {
         "year": 2027,
-        "place": "Anaheim, California",
+        "place": "Anaheim, California, USA",
         "eventDates": "August 8 - 12, 2027",
         "website": "https://s2027.siggraph.org/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/sig.yml",
@@ -3560,7 +3487,7 @@
     "[\"Computer Graphics & Multimedia\",\"PacificVis\"]": [
       {
         "year": 2027,
-        "place": "Busan, South Korea",
+        "place": "Busan, Republic of Korea",
         "eventDates": "April 19-22, 2027",
         "website": "https://pacificvis2027.github.io/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/pacificvis.yml",
@@ -4020,7 +3947,7 @@
     "[\"Human–Computer Interaction & Ubiquitous Computing\",\"ICWSM\"]": [
       {
         "year": 2027,
-        "place": "Edinburgh, Scotland",
+        "place": "Edinburgh, Scotland, UK",
         "eventDates": null,
         "website": "https://www.icwsm.org/2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/HI/icwsm.yml",
@@ -4178,7 +4105,7 @@
     "[\"Interdisciplinary & Emerging Areas\",\"IEEE Big Data\"]": [
       {
         "year": 2026,
-        "place": "Phoenix, Arizona, United State",
+        "place": "Phoenix, Arizona, USA",
         "eventDates": "December 14-17, 2026",
         "website": "https://bigdataieee.org/BigData2026/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/bigdata.yml",
