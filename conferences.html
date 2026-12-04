@@ -63,9 +63,10 @@
         <div class="conference-deadline-controls">
           <label><input id="conference-upcoming" type="checkbox" disabled> Upcoming Deadlines</label>
           <label>Sort by
-            <select id="conference-sort" disabled>
+            <select id="conference-sort">
+              <option value="alphabetical" selected>Abbreviation (A–Z)</option>
               <option value="directory">CCF field and rank</option>
-              <option value="deadline">Earliest deadline</option>
+              <option value="deadline" id="conference-sort-deadline" disabled>Earliest deadline</option>
             </select>
           </label>
         </div>

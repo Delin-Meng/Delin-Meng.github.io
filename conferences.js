@@ -4,10 +4,12 @@ const rank = document.querySelector("#conference-rank");
 const bk21Filter = document.querySelector("#conference-bk21");
 const upcoming = document.querySelector("#conference-upcoming");
 const sort = document.querySelector("#conference-sort");
+const deadlineSort = document.querySelector("#conference-sort-deadline");
 const results = document.querySelector("#conference-results");
 const count = document.querySelector("#conference-count");
 const syncStatus = document.querySelector("#conference-sync-status");
 const grades = ["A", "B", "C"];
+const abbreviationOrder = new Intl.Collator("en", { sensitivity: "base", ignorePunctuation: true });
 let deadlines = null;
 let events = {};
 
@@ -133,12 +135,16 @@ function renderConferences() {
   count.textContent = `${matches.length} ${matches.length === 1 ? "conference" : "conferences"}`;
   if (!matches.length) {
     fragment.append(element("p", "No conferences match your filters.", "panel conference-empty"));
-  } else if (sort.value === "deadline") {
-    matches.sort((a, b) => (a.next?.instant ?? Infinity) - (b.next?.instant ?? Infinity));
+  } else if (sort.value !== "directory") {
+    const byDeadline = sort.value === "deadline";
+    matches.sort((a, b) => {
+      const deadlineOrder = byDeadline ? (a.next?.instant ?? Infinity) - (b.next?.instant ?? Infinity) : 0;
+      return deadlineOrder || abbreviationOrder.compare(a.entry[0] || a.entry[1], b.entry[0] || b.entry[1]);
+    });
     const panel = element("section", "", "panel conference-category");
     const list = element("ul", "", "conference-list");
     matches.forEach(match => list.append(conferenceRow(match, true)));
-    panel.append(element("h2", "Conferences by deadline"), list);
+    panel.append(element("h2", byDeadline ? "Conferences by deadline" : "Conferences A–Z"), list);
     fragment.append(panel);
   } else {
     for (const [index, category] of conferenceCategories.entries()) {
@@ -194,7 +200,7 @@ async function loadDeadlines() {
     deadlines = snapshot.deadlines;
     events = snapshot.events || {};
     upcoming.disabled = false;
-    sort.disabled = false;
+    deadlineSort.disabled = false;
     const updated = new Intl.DateTimeFormat("en", {
       dateStyle: "medium",
       timeStyle: "short",
