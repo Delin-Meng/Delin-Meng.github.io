@@ -69,13 +69,19 @@ function publishedText(value) {
     : null;
 }
 
+const locationAbbreviations = new Set(["USA", "UAE", "SAR", "PRC", "ROC", "DPRK", "NYC", "KIT", "VIECON"]);
+
 function conferenceLocation(value) {
   const place = publishedText(value);
   if (!place) return null;
 
   return place
     .replace(/\bTaiwan\b(?:,\s*China\b)?/gi, "China")
-    .replace(/\bSouth[\s-]+Korea\b/gi, "Republic of Korea")
+    .replace(/\b(?:South[\s-]+Korea|Republic\s+of\s+Korea)\b/gi, "Republic of Korea")
+    .replace(/\b(Hong\s+Kong|Maca[ou])\b(?:[\s,]+(?:SAR\b|Special Administrative Region\b))*/gi,
+      (_, region) => region.toLowerCase().startsWith("hong") ? "Hong Kong SAR" : "Macao SAR")
+    .replace(/(?<![\p{L}\p{M}])\p{Lu}{3,}(?![\p{L}\p{M}])/gu, word =>
+      locationAbbreviations.has(word) ? word : word[0] + word.slice(1).toLowerCase())
     .replace(/\bSan Jose,\s*CA$/i, "San Jose, California, USA")
     .replace(/,\s*(California|Colorado|Utah)$/i, ", $1, USA")
     .replace(/,\s*Scotland$/i, ", Scotland, UK")

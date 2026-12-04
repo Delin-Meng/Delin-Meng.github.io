@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T01:48:14.250Z",
+  "syncedAt": "2026-12-04T01:54:09.060Z",
   "deadlines": {
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ISCA\"]": [
       {
@@ -467,7 +467,7 @@
     "[\"Network & Information Security\",\"AsiaCCS\"]": [
       {
         "year": 2027,
-        "place": "Macau, China",
+        "place": "Macao SAR, China",
         "eventDates": "July 12-16, 2027",
         "website": "https://asiaccs2027.cityu.edu.mo/index.html",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml",
@@ -1431,7 +1431,7 @@
     "[\"Artificial Intelligence\",\"COLING\"]": [
       {
         "year": 2027,
-        "place": "Macau SAR, China / Online",
+        "place": "Macao SAR, China / Online",
         "eventDates": "May 9-14 (in-person) and 6-7 (virtual), 2027",
         "website": "https://2027.coling-iccl.org/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml",
@@ -2261,7 +2261,7 @@
     "[\"Computer Networks\",\"GLOBECOM\"]": [
       {
         "year": 2026,
-        "place": "Macao, China",
+        "place": "Macao SAR, China",
         "eventDates": "December 7-11, 2026",
         "website": "https://globecom2026.ieee-globecom.org/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml",
@@ -2351,7 +2351,7 @@
     "[\"Network & Information Security\",\"S&P\"]": [
       {
         "year": 2027,
-        "place": "MONTREAL, CANADA",
+        "place": "Montreal, Canada",
         "eventDates": "May 17-19, 2027",
         "website": "https://sp2027.ieee-security.org/index.html",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/sp.yml",
@@ -2391,7 +2391,7 @@
     "[\"Network & Information Security\",\"ASIACRYPT\"]": [
       {
         "year": 2026,
-        "place": "Hong Kong, China",
+        "place": "Hong Kong SAR, China",
         "eventDates": "December 7-11, 2026",
         "website": "https://asiacrypt.iacr.org/2026/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiacrypt.yml",
@@ -2471,7 +2471,7 @@
     "[\"Network & Information Security\",\"AsiaCCS\"]": [
       {
         "year": 2027,
-        "place": "Macau, China",
+        "place": "Macao SAR, China",
         "eventDates": "July 12-16, 2027",
         "website": "https://asiaccs2027.cityu.edu.mo/index.html",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml",
@@ -3427,7 +3427,7 @@
     "[\"Computer Graphics & Multimedia\",\"PG\"]": [
       {
         "year": 2027,
-        "place": "Hong Kong, China",
+        "place": "Hong Kong SAR, China",
         "eventDates": "October 10-13, 2027",
         "website": "https://pacificgraphics2027.github.io/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/pg.yml",
@@ -3607,7 +3607,7 @@
     "[\"Artificial Intelligence\",\"ICCV\"]": [
       {
         "year": 2027,
-        "place": "Hong Kong, China",
+        "place": "Hong Kong SAR, China",
         "eventDates": "October 5-7, 2027",
         "website": "https://iccv.thecvf.com/Conferences/2027",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccv.yml",
@@ -3677,7 +3677,7 @@
     "[\"Artificial Intelligence\",\"COLING\"]": [
       {
         "year": 2027,
-        "place": "Macau SAR, China / Online",
+        "place": "Macao SAR, China / Online",
         "eventDates": "May 9-14 (in-person) and 6-7 (virtual), 2027",
         "website": "https://2027.coling-iccl.org/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml",
@@ -4095,7 +4095,7 @@
     "[\"Interdisciplinary & Emerging Areas\",\"WINE\"]": [
       {
         "year": 2026,
-        "place": "Hong Kong, China",
+        "place": "Hong Kong SAR, China",
         "eventDates": "December 1-4, 2026",
         "website": "https://wine2026conf.github.io/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/wine.yml",
