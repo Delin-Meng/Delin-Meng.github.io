@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T01:56:02.413Z",
+  "syncedAt": "2026-12-04T02:01:49.788Z",
   "deadlines": {
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ISCA\"]": [
       {
@@ -531,7 +531,7 @@
     "[\"Network & Information Security\",\"SecureComm\"]": [
       {
         "year": 2027,
-        "place": "Hefei, China",
+        "place": "Hefei, Anhui, China",
         "eventDates": "October 15-18, 2027",
         "website": "https://securecomm.eai-conferences.org/2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/securecomm.yml",
@@ -545,7 +545,7 @@
       },
       {
         "year": 2027,
-        "place": "Hefei, China",
+        "place": "Hefei, Anhui, China",
         "eventDates": "October 15-18, 2027",
         "website": "https://securecomm.eai-conferences.org/2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/securecomm.yml",
@@ -596,7 +596,7 @@
     "[\"Network & Information Security\",\"BlockSys\"]": [
       {
         "year": 2027,
-        "place": "Foshan, China",
+        "place": "Foshan, Guangdong, China",
         "eventDates": "April 9-11, 2027",
         "website": "https://blocksys.info/2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/blocksys.yml",
@@ -984,7 +984,7 @@
     "[\"Databases, Data Mining & Information Retrieval\",\"APWeb\"]": [
       {
         "year": 2027,
-        "place": "Guiyang, China / Online",
+        "place": "Guiyang, Guizhou, China / Online",
         "eventDates": "August 29-31, 2027",
         "website": "https://conferences.sigappfr.org/apweb2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/apweb.yml",
@@ -998,7 +998,7 @@
       },
       {
         "year": 2027,
-        "place": "Guiyang, China / Online",
+        "place": "Guiyang, Guizhou, China / Online",
         "eventDates": "August 29-31, 2027",
         "website": "https://conferences.sigappfr.org/apweb2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/apweb.yml",
@@ -1208,7 +1208,7 @@
     "[\"Computer Graphics & Multimedia\",\"ICME\"]": [
       {
         "year": 2027,
-        "place": "Xiamen, China",
+        "place": "Xiamen, Fujian, China",
         "eventDates": "July 13-17, 2027",
         "website": "https://2027.ieeeicme.org/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml",
@@ -1259,7 +1259,7 @@
     "[\"Computer Graphics & Multimedia\",\"CASAXR (formerly CASA)\"]": [
       {
         "year": 2027,
-        "place": "Xi'an, China",
+        "place": "Xi'an, Shaanxi, China",
         "eventDates": "June 4-6, 2027",
         "website": "https://www.cgs-network.org/casaxr27/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/casa.yml",
@@ -1819,7 +1819,7 @@
     "[\"Interdisciplinary & Emerging Areas\",\"ICIC\"]": [
       {
         "year": 2027,
-        "place": "Jinan, China",
+        "place": "Jinan, Shandong, China",
         "eventDates": "July 22-26, 2027",
         "website": "http://ic-icc.cn/2027/index.php",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/icic.yml",
@@ -2095,7 +2095,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ATS\"]": [
       {
         "year": 2026,
-        "place": "Kaohsiung, China",
+        "place": "Kaohsiung, Taiwan, China",
         "eventDates": "December 1-3, 2026",
         "website": "https://www.ats2026.tw/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ats.yml",
@@ -2135,7 +2135,7 @@
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ISPD\"]": [
       {
         "year": 2027,
-        "place": "Taipei, China",
+        "place": "Taipei, Taiwan, China",
         "eventDates": "March 30 - April 2, 2027",
         "website": "https://ispd.cc/ispd2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DS/ispd.yml",
@@ -2321,7 +2321,7 @@
     "[\"Computer Networks\",\"MSN\"]": [
       {
         "year": 2026,
-        "place": "Ningbo, China",
+        "place": "Ningbo, Zhejiang, China",
         "eventDates": "December 18-20, 2026",
         "website": "https://ieee-msn.org/2026",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/msn.yml",
@@ -2441,7 +2441,7 @@
     "[\"Network & Information Security\",\"PKC\"]": [
       {
         "year": 2027,
-        "place": "Taipei, China",
+        "place": "Taipei, Taiwan, China",
         "eventDates": "March 1-4, 2027",
         "website": "https://pkc.iacr.org/2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/pkc.yml",
@@ -2551,7 +2551,7 @@
     "[\"Network & Information Security\",\"SecureComm\"]": [
       {
         "year": 2027,
-        "place": "Hefei, China",
+        "place": "Hefei, Anhui, China",
         "eventDates": "October 15-18, 2027",
         "website": "https://securecomm.eai-conferences.org/2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/securecomm.yml",
@@ -2601,7 +2601,7 @@
     "[\"Network & Information Security\",\"BlockSys\"]": [
       {
         "year": 2027,
-        "place": "Foshan, China",
+        "place": "Foshan, Guangdong, China",
         "eventDates": "April 9-11, 2027",
         "website": "https://blocksys.info/2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/blocksys.yml",
@@ -2641,7 +2641,7 @@
     "[\"Software Engineering, Systems Software & Programming Languages\",\"FSE\"]": [
       {
         "year": 2027,
-        "place": "Shenzhen, China",
+        "place": "Shenzhen, Guangdong, China",
         "eventDates": "July 12-16, 2027",
         "website": "https://conf.researchr.org/home/fse-2027",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SE/fse.yml",
@@ -3029,7 +3029,7 @@
     "[\"Databases, Data Mining & Information Retrieval\",\"DASFAA\"]": [
       {
         "year": 2027,
-        "place": "Shenyang, China",
+        "place": "Shenyang, Liaoning, China",
         "eventDates": "May 27-30, 2027",
         "website": "https://dasfaa2027.github.io/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/dasfaa.yml",
@@ -3109,7 +3109,7 @@
     "[\"Databases, Data Mining & Information Retrieval\",\"APWeb\"]": [
       {
         "year": 2027,
-        "place": "Guiyang, China / Online",
+        "place": "Guiyang, Guizhou, China / Online",
         "eventDates": "August 29-31, 2027",
         "website": "https://conferences.sigappfr.org/apweb2027/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/apweb.yml",
@@ -3279,7 +3279,7 @@
     "[\"Computer Science Theory\",\"ISAAC\"]": [
       {
         "year": 2026,
-        "place": "Hangzhou, China",
+        "place": "Hangzhou, Zhejiang, China",
         "eventDates": "December 7-9, 2026",
         "website": "https://www.algo-door.com/isaac2026/index.html",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/isaac.yml",
@@ -3407,7 +3407,7 @@
     "[\"Computer Graphics & Multimedia\",\"ICME\"]": [
       {
         "year": 2027,
-        "place": "Xiamen, China",
+        "place": "Xiamen, Fujian, China",
         "eventDates": "July 13-17, 2027",
         "website": "https://2027.ieeeicme.org/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/icme.yml",
@@ -3457,7 +3457,7 @@
     "[\"Computer Graphics & Multimedia\",\"CASAXR (formerly CASA)\"]": [
       {
         "year": 2027,
-        "place": "Xi'an, China",
+        "place": "Xi'an, Shaanxi, China",
         "eventDates": "June 4-6, 2027",
         "website": "https://www.cgs-network.org/casaxr27/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CG/casa.yml",
@@ -4115,7 +4115,7 @@
     "[\"Interdisciplinary & Emerging Areas\",\"ICIC\"]": [
       {
         "year": 2027,
-        "place": "Jinan, China",
+        "place": "Jinan, Shandong, China",
         "eventDates": "July 22-26, 2027",
         "website": "http://ic-icc.cn/2027/index.php",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/MX/icic.yml",

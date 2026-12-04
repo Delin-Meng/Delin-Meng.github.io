@@ -71,12 +71,44 @@ function publishedText(value) {
 
 const locationAbbreviations = new Set(["USA", "UAE", "SAR", "PRC", "ROC", "DPRK", "NYC", "KIT", "VIECON"]);
 
+const chineseCityProvinces = new Map(Object.entries({
+  Anhui: ["Hefei", "Huangshan", "Wuhu"],
+  Fujian: ["Fuzhou", "Quanzhou", "Xiamen"],
+  Gansu: ["Lanzhou"],
+  Guangdong: ["Dongguan", "Foshan", "Guangzhou", "Hengqin", "Shantou", "Shenzhen", "Zhuhai"],
+  Guangxi: ["Guilin", "Nanning"],
+  Guizhou: ["Guiyang"],
+  Hainan: ["Haikou", "Hainan Island", "Sanya"],
+  Hebei: ["Qinhuangdao", "Shijiazhuang"],
+  Heilongjiang: ["Harbin"],
+  Henan: ["Kaifeng", "Luoyang", "Zhengzhou"],
+  Hubei: ["Wuhan", "Yichang"],
+  Hunan: ["Changsha", "Xiangtan"],
+  "Inner Mongolia": ["Hohhot"],
+  Jiangsu: ["Nanjing", "Nantong", "Suzhou", "Wuxi", "Xuzhou", "Yangzhou", "Zhenjiang"],
+  Jiangxi: ["Nanchang"],
+  Jilin: ["Changchun"],
+  Liaoning: ["Dalian", "Shenyang"],
+  Ningxia: ["Yinchuan"],
+  Qinghai: ["Xining"],
+  Shaanxi: ["Xi'an", "Xi’an", "Xian"],
+  Shandong: ["Jinan", "Qingdao", "Weihai", "Yantai"],
+  Shanxi: ["Taiyuan"],
+  Sichuan: ["Chengdu", "Mianyang"],
+  Taiwan: ["Chiayi", "Hsinchu", "Kaohsiung", "Keelung", "New Taipei", "Taichung", "Tainan", "Taipei", "Taoyuan"],
+  Tibet: ["Lhasa"],
+  Xinjiang: ["Urumchi", "Urumqi", "Ürümqi"],
+  Yunnan: ["Dali", "Kunming"],
+  Zhejiang: ["Haining", "Hangzhou", "Jiaxing", "Jinhua", "Ningbo", "Shaoxing", "Wenzhou", "Wuzhen"],
+}).flatMap(([province, cities]) => cities.map(city => [city.toLowerCase(), province])));
+
 function conferenceLocation(value) {
   const place = publishedText(value);
   if (!place) return null;
 
   return place
-    .replace(/\bTaiwan\b(?:,\s*China\b)?/gi, "China")
+    .replace(/，/g, ",")
+    .replace(/\bTaiwan(?:\s+Province)?\b(?:,\s*China\b)?/gi, "Taiwan, China")
     .replace(/\b(?:South[\s-]+Korea|Republic\s+of\s+Korea)\b/gi, "Republic of Korea")
     .replace(/\b(Hong\s+Kong|Maca[ou])\b(?:[\s,]+(?:SAR\b|Special Administrative Region\b))*/gi,
       (_, region) => {
@@ -86,6 +118,17 @@ function conferenceLocation(value) {
       })
     .replace(/(?<![\p{L}\p{M}])\p{Lu}{3,}(?![\p{L}\p{M}])/gu, word =>
       locationAbbreviations.has(word) ? word : word[0] + word.slice(1).toLowerCase())
+    .replace(/\b(?:P\.?\s*R\.?\s+China|PRC)\b/gi, "China")
+    .replace(/^[^,;()/]+$/u, locality =>
+      chineseCityProvinces.has(locality.toLowerCase()) ? `${locality}, China` : locality)
+    .replace(/([\p{L}\p{M}'’]+(?: [\p{L}\p{M}'’]+)*),\s*China\b/giu, (location, locality) => {
+      const words = locality.toLowerCase().split(" ");
+      for (let start = 0; start < words.length; start++) {
+        const province = chineseCityProvinces.get(words.slice(start).join(" "));
+        if (province) return `${locality}, ${province}, China`;
+      }
+      return location;
+    })
     .replace(/\bSan Jose,\s*CA$/i, "San Jose, California, USA")
     .replace(/,\s*(California|Colorado|Utah)$/i, ", $1, USA")
     .replace(/,\s*Scotland$/i, ", Scotland, UK")
