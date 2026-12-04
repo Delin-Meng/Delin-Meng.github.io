@@ -79,7 +79,11 @@ function conferenceLocation(value) {
     .replace(/\bTaiwan\b(?:,\s*China\b)?/gi, "China")
     .replace(/\b(?:South[\s-]+Korea|Republic\s+of\s+Korea)\b/gi, "Republic of Korea")
     .replace(/\b(Hong\s+Kong|Maca[ou])\b(?:[\s,]+(?:SAR\b|Special Administrative Region\b))*/gi,
-      (_, region) => region.toLowerCase().startsWith("hong") ? "Hong Kong SAR" : "Macao SAR")
+      (_, region) => {
+        const spelling = region.toLowerCase();
+        if (spelling.startsWith("hong")) return "Hong Kong SAR";
+        return spelling === "macau" ? "Macau SAR" : "Macao SAR";
+      })
     .replace(/(?<![\p{L}\p{M}])\p{Lu}{3,}(?![\p{L}\p{M}])/gu, word =>
       locationAbbreviations.has(word) ? word : word[0] + word.slice(1).toLowerCase())
     .replace(/\bSan Jose,\s*CA$/i, "San Jose, California, USA")

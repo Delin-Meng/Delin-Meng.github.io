@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T01:54:09.060Z",
+  "syncedAt": "2026-12-04T01:56:02.413Z",
   "deadlines": {
     "[\"Architecture, Parallel & Distributed Computing, and Storage\",\"ISCA\"]": [
       {
@@ -467,7 +467,7 @@
     "[\"Network & Information Security\",\"AsiaCCS\"]": [
       {
         "year": 2027,
-        "place": "Macao SAR, China",
+        "place": "Macau SAR, China",
         "eventDates": "July 12-16, 2027",
         "website": "https://asiaccs2027.cityu.edu.mo/index.html",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml",
@@ -1431,7 +1431,7 @@
     "[\"Artificial Intelligence\",\"COLING\"]": [
       {
         "year": 2027,
-        "place": "Macao SAR, China / Online",
+        "place": "Macau SAR, China / Online",
         "eventDates": "May 9-14 (in-person) and 6-7 (virtual), 2027",
         "website": "https://2027.coling-iccl.org/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml",
@@ -2471,7 +2471,7 @@
     "[\"Network & Information Security\",\"AsiaCCS\"]": [
       {
         "year": 2027,
-        "place": "Macao SAR, China",
+        "place": "Macau SAR, China",
         "eventDates": "July 12-16, 2027",
         "website": "https://asiaccs2027.cityu.edu.mo/index.html",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/SC/asiaccs.yml",
@@ -3677,7 +3677,7 @@
     "[\"Artificial Intelligence\",\"COLING\"]": [
       {
         "year": 2027,
-        "place": "Macao SAR, China / Online",
+        "place": "Macau SAR, China / Online",
         "eventDates": "May 9-14 (in-person) and 6-7 (virtual), 2027",
         "website": "https://2027.coling-iccl.org/",
         "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml",
