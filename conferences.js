@@ -3,6 +3,7 @@ const field = document.querySelector("#conference-field");
 const rank = document.querySelector("#conference-rank");
 const bk21Filter = document.querySelector("#conference-bk21");
 const upcoming = document.querySelector("#conference-upcoming");
+const sort = document.querySelector("#conference-sort");
 const results = document.querySelector("#conference-results");
 const count = document.querySelector("#conference-count");
 const syncStatus = document.querySelector("#conference-sync-status");
@@ -109,12 +110,9 @@ function renderConferences() {
     for (const grade of grades) {
       if (rank.value && rank.value !== grade) continue;
       category[grade].forEach(entry => {
-        const bk21 = entry[4];
-        if (bk21Filter.value === "missing" && bk21) return;
-        if (bk21Filter.value && bk21Filter.value !== "missing") {
-          const scores = bk21?.split(" / ").map(score => score.split(" ")[0]) || [];
-          if (!scores.includes(bk21Filter.value)) return;
-        }
+        const scores = entry[4]?.split(" / ").map(score => Number.parseInt(score, 10)) || [];
+        if (bk21Filter.value === "missing" && scores.length) return;
+        if (bk21Filter.value && bk21Filter.value !== "missing" && !scores.includes(Number(bk21Filter.value))) return;
         const searchable = [...entry.slice(0, 3), category.field, category.chinese].join(" ").toLowerCase();
         if (!words.every(word => searchable.includes(word))) return;
         const venueKey = JSON.stringify([category.field, entry[0] || entry[1]]);
@@ -123,7 +121,7 @@ function renderConferences() {
         const event = next ?? events[venueKey]?.find(edition => edition.endsAt
           ? Date.parse(edition.endsAt) >= now
           : edition.year > new Date(now).getUTCFullYear());
-        matches.push({ category, grade, entry, next, event });
+        matches.push({ category, grade, entry, next, event, bk21Score: Math.max(0, ...scores) });
       });
     }
   });
@@ -132,15 +130,36 @@ function renderConferences() {
   if (!matches.length) {
     fragment.append(element("p", "No conferences match your filters.", "panel conference-empty"));
   } else {
-    const byDeadline = upcoming.checked;
+    const mode = sort.value === "ccf" || sort.value === "bk21"
+      ? sort.value
+      : upcoming.checked ? "deadline" : "alphabetical";
+    const compare = {
+      ccf: (a, b) => grades.indexOf(a.grade) - grades.indexOf(b.grade),
+      bk21: (a, b) => b.bk21Score - a.bk21Score,
+      deadline: (a, b) => a.next.instant - b.next.instant,
+      alphabetical: () => 0,
+    };
+    const headings = {
+      ccf: "Conferences by CCF rank",
+      bk21: "Conferences by BK21 IF",
+      deadline: "Conferences by deadline",
+      alphabetical: "Conferences A–Z",
+    };
     matches.sort((a, b) => {
-      const deadlineOrder = byDeadline ? a.next.instant - b.next.instant : 0;
-      return deadlineOrder || abbreviationOrder.compare(a.entry[0] || a.entry[1], b.entry[0] || b.entry[1]);
+      return compare[mode](a, b) || abbreviationOrder.compare(a.entry[0] || a.entry[1], b.entry[0] || b.entry[1]);
     });
     const panel = element("section", "", "panel conference-category");
     const list = element("ul", "", "conference-list");
-    matches.forEach(match => list.append(conferenceRow(match)));
-    panel.append(element("h2", byDeadline ? "Conferences by deadline" : "Conferences A–Z"), list);
+    const missing = element("ul", "", "conference-list");
+    for (const match of matches) {
+      const group = mode === "bk21" && !match.bk21Score ? missing : list;
+      group.append(conferenceRow(match));
+    }
+    panel.append(element("h2", headings[mode]));
+    if (list.children.length) panel.append(list);
+    if (missing.children.length) {
+      panel.append(element("h3", "No BK21 IF", "conference-rank"), missing);
+    }
     fragment.append(panel);
   }
   results.replaceChildren(fragment);
@@ -161,7 +180,7 @@ for (const grade of grades) {
 }
 document.querySelector("#conference-total").textContent = total;
 search.addEventListener("input", renderConferences);
-[field, rank, bk21Filter, upcoming].forEach(control => control.addEventListener("change", renderConferences));
+[field, rank, bk21Filter, upcoming, sort].forEach(control => control.addEventListener("change", renderConferences));
 renderConferences();
 
 async function loadDeadlines() {
