@@ -182,6 +182,7 @@ document.querySelector("#conference-total").textContent = total;
 search.addEventListener("input", renderConferences);
 [field, rank, bk21Filter, upcoming, sort].forEach(control => control.addEventListener("change", renderConferences));
 renderConferences();
+sort.disabled = false;
 
 async function loadDeadlines() {
   try {
